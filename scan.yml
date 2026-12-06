@@ -1,0 +1,28 @@
+name: Escaneo diario
+
+on:
+  schedule:
+    # Lunes a viernes a las 22:00 UTC (19:00 en Argentina), despues del cierre de EE.UU.
+    - cron: "0 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  escanear:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - run: python scan.py
+      - name: Guardar resultado
+        run: |
+          git config user.name "escaner"
+          git config user.email "escaner@users.noreply.github.com"
+          git add docs/data.json
+          git diff --staged --quiet || git commit -m "Actualizar datos"
+          git push
