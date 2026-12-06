@@ -1,0 +1,14 @@
+# Un simbolo por linea. Lo que va despues de # es un comentario.
+# Por defecto se usa la accion de EE.UU. que respalda cada CEDEAR (datos mas completos).
+# Para escanear el CEDEAR en pesos, agrega .BA (por ejemplo AAPL.BA). Los datos pueden ser incompletos.
+AAPL
+MSFT
+NVDA
+TSLA
+AMZN
+GOOGL
+META
+KO
+MELI
+GGAL
+YPF
