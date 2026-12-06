@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-06T20:49:39+00:00",
+ "updated": "2026-12-06T20:58:29+00:00",
  "asof": "2026-12-06",
- "total": 144,
- "con_senal": 0,
+ "total": 161,
+ "con_senal": 3,
  "items": [
+  {
+   "date": "2026-12-04",
+   "close": 1765.0,
+   "change_pct": 8.75,
+   "pattern": "Envolvente alcista",
+   "rvol": 3.04,
+   "high_volume": true,
+   "symbol": "SUPV.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 4.98,
+   "change_pct": 8.73,
+   "pattern": "Envolvente alcista",
+   "rvol": 1.51,
+   "high_volume": true,
+   "symbol": "SUPV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 8.59,
+   "change_pct": 2.63,
+   "pattern": "Envolvente alcista",
+   "rvol": 0.76,
+   "high_volume": false,
+   "symbol": "BBAR"
+  },
   {
    "date": "2026-12-04",
    "close": 88.28,
@@ -78,6 +105,15 @@
   },
   {
    "date": "2026-12-04",
+   "close": 33.25,
+   "change_pct": 2.37,
+   "pattern": null,
+   "rvol": 1.78,
+   "high_volume": true,
+   "symbol": "YPF"
+  },
+  {
+   "date": "2026-12-04",
    "close": 91.32,
    "change_pct": -6.22,
    "pattern": null,
@@ -114,6 +150,15 @@
   },
   {
    "date": "2026-12-04",
+   "close": 5825.0,
+   "change_pct": 2.28,
+   "pattern": null,
+   "rvol": 1.46,
+   "high_volume": true,
+   "symbol": "YPFD.BA"
+  },
+  {
+   "date": "2026-12-04",
    "close": 13.38,
    "change_pct": 1.98,
    "pattern": null,
@@ -129,6 +174,24 @@
    "rvol": 1.28,
    "high_volume": true,
    "symbol": "SNOW"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1121.0,
+   "change_pct": 0.45,
+   "pattern": null,
+   "rvol": 1.28,
+   "high_volume": true,
+   "symbol": "EDN.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 5015.0,
+   "change_pct": 3.14,
+   "pattern": null,
+   "rvol": 1.23,
+   "high_volume": true,
+   "symbol": "BBAR.BA"
   },
   {
    "date": "2026-12-04",
@@ -177,6 +240,15 @@
   },
   {
    "date": "2026-12-04",
+   "close": 1473.0,
+   "change_pct": 2.29,
+   "pattern": null,
+   "rvol": 1.15,
+   "high_volume": false,
+   "symbol": "CRES.BA"
+  },
+  {
+   "date": "2026-12-04",
    "close": 5241.55,
    "change_pct": -5.01,
    "pattern": null,
@@ -219,6 +291,15 @@
    "rvol": 1.11,
    "high_volume": false,
    "symbol": "GGAL.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 27.37,
+   "change_pct": 3.99,
+   "pattern": null,
+   "rvol": 1.11,
+   "high_volume": false,
+   "symbol": "GGAL"
   },
   {
    "date": "2026-12-04",
@@ -284,6 +365,15 @@
    "symbol": "KO"
   },
   {
+   "date": "2026-12-06",
+   "close": 1451.05,
+   "change_pct": 9.28,
+   "pattern": null,
+   "rvol": 1.02,
+   "high_volume": false,
+   "symbol": "ETH-USD"
+  },
+  {
    "date": "2026-12-04",
    "close": 1.21,
    "change_pct": -8.33,
@@ -309,15 +399,6 @@
    "rvol": 1.01,
    "high_volume": false,
    "symbol": "IEMG"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 1451.2,
-   "change_pct": 9.29,
-   "pattern": null,
-   "rvol": 1.01,
-   "high_volume": false,
-   "symbol": "ETH-USD"
   },
   {
    "date": "2026-12-04",
@@ -429,10 +510,10 @@
   },
   {
    "date": "2026-12-06",
-   "close": 46666.82,
-   "change_pct": 8.48,
+   "close": 46700.5,
+   "change_pct": 8.56,
    "pattern": null,
-   "rvol": 0.94,
+   "rvol": 0.93,
    "high_volume": false,
    "symbol": "BTC-USD"
   },
@@ -669,6 +750,15 @@
    "rvol": 0.84,
    "high_volume": false,
    "symbol": "WEAT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 10.51,
+   "change_pct": -0.1,
+   "pattern": null,
+   "rvol": 0.83,
+   "high_volume": false,
+   "symbol": "CEPU"
   },
   {
    "date": "2026-12-04",
@@ -939,6 +1029,15 @@
    "rvol": 0.73,
    "high_volume": false,
    "symbol": "CRWV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 37.78,
+   "change_pct": 1.23,
+   "pattern": null,
+   "rvol": 0.73,
+   "high_volume": false,
+   "symbol": "COME.BA"
   },
   {
    "date": "2026-12-04",
@@ -1230,6 +1329,15 @@
   },
   {
    "date": "2026-12-04",
+   "close": 12.77,
+   "change_pct": 0.08,
+   "pattern": null,
+   "rvol": 0.46,
+   "high_volume": false,
+   "symbol": "EDN"
+  },
+  {
+   "date": "2026-12-04",
    "close": 17.37,
    "change_pct": -1.03,
    "pattern": null,
@@ -1290,9 +1398,46 @@
    "rvol": null,
    "high_volume": false,
    "symbol": "^VIX"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 1621.0,
+   "change_pct": 0.22,
+   "pattern": null,
+   "rvol": null,
+   "high_volume": false,
+   "symbol": "ARS=X"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 104.9,
+   "change_pct": -0.13,
+   "pattern": null,
+   "rvol": null,
+   "high_volume": false,
+   "symbol": "DX-Y.NYB"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 160.93,
+   "change_pct": 0.22,
+   "pattern": null,
+   "rvol": null,
+   "high_volume": false,
+   "symbol": "JPY=X"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 1.08,
+   "change_pct": 0.1,
+   "pattern": null,
+   "rvol": null,
+   "high_volume": false,
+   "symbol": "EURUSD=X"
   }
  ],
  "errors": [
-  "ANT"
+  "ANT",
+  "^MERV"
  ]
 }
