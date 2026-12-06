@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:20:47+00:00",
+ "updated": "2026-12-06T21:27:16+00:00",
  "asof": "2026-12-06",
  "total": 161,
  "con_senal": 32,
@@ -2183,8 +2183,8 @@
   },
   {
    "date": "2026-12-06",
-   "close": 46583.76,
-   "change_pct": 8.29,
+   "close": 46603.49,
+   "change_pct": 8.33,
    "rvol": 0.93,
    "high_volume": false,
    "has_signal": true,
@@ -2210,7 +2210,7 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 8.29,
+    "pct": 8.33,
     "date": "2026-12-06"
    },
    "symbol": "BTC-USD"
@@ -4665,9 +4665,9 @@
   },
   {
    "date": "2026-12-06",
-   "close": 1444.08,
+   "close": 1444.07,
    "change_pct": 8.75,
-   "rvol": 1.0,
+   "rvol": 1.01,
    "high_volume": false,
    "has_signal": false,
    "has_last_signal": false,
