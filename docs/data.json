@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-06T21:40:01+00:00",
+ "updated": "2026-12-06T23:20:30+00:00",
  "asof": "2026-12-06",
  "total": 161,
+ "sectores": [
+  "FOREX",
+  "ARGENTINA",
+  "ÍNDICES Y MACRO",
+  "CRIPTOMONEDAS",
+  "MAG7 + ETF",
+  "HARDWARE Y SEMICONDUCTORES",
+  "SOFTWARE / IA EMPRESARIAL",
+  "BANCOS Y PAGOS",
+  "DEFENSIVOS Y CONSUMO",
+  "FINTECH",
+  "CRIPTO MINERAS Y DATA CENTERS",
+  "GROWTH - ESPECULATIVO",
+  "E-COMMERCE",
+  "ENERGÍA / NUCLEAR / ELÉCTRICAS",
+  "SALUD",
+  "ESPACIO / DEFENSA / INDUSTRIAL",
+  "METALES Y MINERÍA",
+  "ETFS DE RENTA VARIABLE",
+  "COBERTURA INVERSA Y APALANCAMIENTO",
+  "COMMODITIES"
+ ],
  "positivas": 13,
  "negativas": 30,
  "items": [
@@ -44,7 +66,8 @@
     "b1": 2.13,
     "delta": 1.35
    },
-   "symbol": "AI"
+   "symbol": "AI",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -85,7 +108,8 @@
     "b1": 2.0,
     "delta": -0.35
    },
-   "symbol": "SUPV.BA"
+   "symbol": "SUPV.BA",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -126,7 +150,8 @@
     "b1": 2.09,
     "delta": 1.93
    },
-   "symbol": "MSTR"
+   "symbol": "MSTR",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -167,7 +192,8 @@
     "b1": 2.36,
     "delta": 4.12
    },
-   "symbol": "RGTI"
+   "symbol": "RGTI",
+   "sector": "GROWTH - ESPECULATIVO"
   },
   {
    "date": "2026-12-04",
@@ -208,7 +234,8 @@
     "b1": 1.94,
     "delta": -0.92
    },
-   "symbol": "ORCL"
+   "symbol": "ORCL",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -249,7 +276,8 @@
     "b1": 1.6,
     "delta": 0.81
    },
-   "symbol": "COIN"
+   "symbol": "COIN",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -290,7 +318,8 @@
     "b1": 2.41,
     "delta": 0.14
    },
-   "symbol": "SUPV"
+   "symbol": "SUPV",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -331,7 +360,8 @@
     "b1": 1.06,
     "delta": -1.79
    },
-   "symbol": "^KS11"
+   "symbol": "^KS11",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -372,7 +402,8 @@
     "b1": 1.48,
     "delta": -3.89
    },
-   "symbol": "TQQQ.BA"
+   "symbol": "TQQQ.BA",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -413,7 +444,8 @@
     "b1": 1.43,
     "delta": 3.31
    },
-   "symbol": "NIO"
+   "symbol": "NIO",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -454,7 +486,8 @@
     "b1": 1.34,
     "delta": -1.51
    },
-   "symbol": "SPXL.BA"
+   "symbol": "SPXL.BA",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -495,7 +528,8 @@
     "b1": 1.62,
     "delta": -0.65
    },
-   "symbol": "ASML"
+   "symbol": "ASML",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -536,7 +570,8 @@
     "b1": 0.7,
     "delta": 2.8
    },
-   "symbol": "LAC"
+   "symbol": "LAC",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -577,7 +612,8 @@
     "b1": 1.89,
     "delta": 0.54
    },
-   "symbol": "HOOD"
+   "symbol": "HOOD",
+   "sector": "FINTECH"
   },
   {
    "date": "2026-12-04",
@@ -618,7 +654,8 @@
     "b1": 3.66,
     "delta": -1.76
    },
-   "symbol": "TQQQ"
+   "symbol": "TQQQ",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -659,7 +696,8 @@
     "b1": 2.05,
     "delta": -0.81
    },
-   "symbol": "TSLA"
+   "symbol": "TSLA",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -700,7 +738,8 @@
     "b1": 0.51,
     "delta": 2.73
    },
-   "symbol": "RIOT"
+   "symbol": "RIOT",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -741,7 +780,8 @@
     "b1": 1.75,
     "delta": -1.24
    },
-   "symbol": "OKLO"
+   "symbol": "OKLO",
+   "sector": "ENERGÍA / NUCLEAR / ELÉCTRICAS"
   },
   {
    "date": "2026-12-04",
@@ -782,7 +822,8 @@
     "b1": 1.58,
     "delta": 0.5
    },
-   "symbol": "URA"
+   "symbol": "URA",
+   "sector": "ENERGÍA / NUCLEAR / ELÉCTRICAS"
   },
   {
    "date": "2026-12-04",
@@ -823,7 +864,8 @@
     "b1": 1.5,
     "delta": -1.65
    },
-   "symbol": "TEAM"
+   "symbol": "TEAM",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -864,7 +906,8 @@
     "b1": 2.85,
     "delta": -0.22
    },
-   "symbol": "SPXL"
+   "symbol": "SPXL",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -905,7 +948,8 @@
     "b1": 1.77,
     "delta": -1.52
    },
-   "symbol": "TLN"
+   "symbol": "TLN",
+   "sector": "ENERGÍA / NUCLEAR / ELÉCTRICAS"
   },
   {
    "date": "2026-12-04",
@@ -946,48 +990,8 @@
     "b1": 1.53,
     "delta": 2.47
    },
-   "symbol": "LAR"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 75.04,
-   "change_pct": -2.73,
-   "rvol": 0.76,
-   "high_volume": false,
-   "categoria": "negativa",
-   "has_last_signal": true,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.87,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.96,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 9.89,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -2.73,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": 1.72,
-    "b3": 1.44,
-    "b2": 1.59,
-    "b1": 1.58,
-    "delta": -0.14
-   },
-   "symbol": "IBKR"
+   "symbol": "LAR",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -1028,7 +1032,50 @@
     "b1": 1.46,
     "delta": 0.51
    },
-   "symbol": "BBAR"
+   "symbol": "BBAR",
+   "sector": "ARGENTINA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 75.04,
+   "change_pct": -2.73,
+   "rvol": 0.76,
+   "high_volume": false,
+   "categoria": "negativa",
+   "has_last_signal": true,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.87,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.96,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 9.89,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -2.73,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.72,
+    "b3": 1.44,
+    "b2": 1.59,
+    "b1": 1.58,
+    "delta": -0.14
+   },
+   "symbol": "IBKR",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -1069,7 +1116,8 @@
     "b1": 2.0,
     "delta": 0.82
    },
-   "symbol": "QCOM"
+   "symbol": "QCOM",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -1110,7 +1158,8 @@
     "b1": 3.21,
     "delta": -2.65
    },
-   "symbol": "CRWV"
+   "symbol": "CRWV",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -1151,7 +1200,8 @@
     "b1": 0.99,
     "delta": -0.52
    },
-   "symbol": "SPCX"
+   "symbol": "SPCX",
+   "sector": "ESPACIO / DEFENSA / INDUSTRIAL"
   },
   {
    "date": "2026-12-04",
@@ -1192,7 +1242,8 @@
     "b1": 3.17,
     "delta": -1.38
    },
-   "symbol": "RKLB"
+   "symbol": "RKLB",
+   "sector": "ESPACIO / DEFENSA / INDUSTRIAL"
   },
   {
    "date": "2026-12-04",
@@ -1233,7 +1284,8 @@
     "b1": 2.1,
     "delta": 0.08
    },
-   "symbol": "KEEL"
+   "symbol": "KEEL",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -1274,7 +1326,8 @@
     "b1": 0.87,
     "delta": 0.39
    },
-   "symbol": "DIA"
+   "symbol": "DIA",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -1315,7 +1368,8 @@
     "b1": 0.27,
     "delta": -0.09
    },
-   "symbol": "CORN"
+   "symbol": "CORN",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -1356,7 +1410,8 @@
     "b1": 1.07,
     "delta": 0.18
    },
-   "symbol": "DOCU"
+   "symbol": "DOCU",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -1397,7 +1452,8 @@
     "b1": 1.99,
     "delta": 0.66
    },
-   "symbol": "PATH"
+   "symbol": "PATH",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -1438,7 +1494,8 @@
     "b1": -0.92,
     "delta": 1.06
    },
-   "symbol": "PSQ.BA"
+   "symbol": "PSQ.BA",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -1479,7 +1536,8 @@
     "b1": 0.93,
     "delta": 1.51
    },
-   "symbol": "IBIT"
+   "symbol": "IBIT",
+   "sector": "CRIPTOMONEDAS"
   },
   {
    "date": "2026-12-04",
@@ -1520,7 +1578,8 @@
     "b1": 1.11,
     "delta": -0.19
    },
-   "symbol": "YPF"
+   "symbol": "YPF",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -1561,7 +1620,8 @@
     "b1": 0.36,
     "delta": 0.04
    },
-   "symbol": "GSG"
+   "symbol": "GSG",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -1602,7 +1662,8 @@
     "b1": 4.48,
     "delta": 5.31
    },
-   "symbol": "JMIA"
+   "symbol": "JMIA",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -1643,7 +1704,8 @@
     "b1": 1.1,
     "delta": 2.6
    },
-   "symbol": "ETHA"
+   "symbol": "ETHA",
+   "sector": "CRIPTOMONEDAS"
   },
   {
    "date": "2026-12-04",
@@ -1684,7 +1746,8 @@
     "b1": 0.72,
     "delta": -0.52
    },
-   "symbol": "YPFD.BA"
+   "symbol": "YPFD.BA",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -1725,48 +1788,8 @@
     "b1": 2.0,
     "delta": 4.42
    },
-   "symbol": "CDE"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 293.19,
-   "change_pct": 3.38,
-   "rvol": 1.28,
-   "high_volume": true,
-   "categoria": "positiva",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.48,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.43,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 8.43,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.38,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": 3.92,
-    "b3": 2.02,
-    "b2": 1.87,
-    "b1": 1.89,
-    "delta": -2.03
-   },
-   "symbol": "SNOW"
+   "symbol": "CDE",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -1807,7 +1830,50 @@
     "b1": 1.13,
     "delta": 0.04
    },
-   "symbol": "EDN.BA"
+   "symbol": "EDN.BA",
+   "sector": "ARGENTINA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 293.19,
+   "change_pct": 3.38,
+   "rvol": 1.28,
+   "high_volume": true,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.48,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.43,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 8.43,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.38,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.92,
+    "b3": 2.02,
+    "b2": 1.87,
+    "b1": 1.89,
+    "delta": -2.03
+   },
+   "symbol": "SNOW",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -1848,7 +1914,8 @@
     "b1": 0.86,
     "delta": 0.16
    },
-   "symbol": "BBAR.BA"
+   "symbol": "BBAR.BA",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -1889,7 +1956,8 @@
     "b1": 0.85,
     "delta": -0.23
    },
-   "symbol": "BAC"
+   "symbol": "BAC",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -1930,7 +1998,8 @@
     "b1": -1.03,
     "delta": 0.02
    },
-   "symbol": "SH"
+   "symbol": "SH",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -1971,89 +2040,8 @@
     "b1": 1.22,
     "delta": 0.13
    },
-   "symbol": "MAGS"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 59.74,
-   "change_pct": 4.62,
-   "rvol": 1.15,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.24,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.39,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 22.82,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.62,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": -1.22,
-    "b3": 0.54,
-    "b2": 1.33,
-    "b1": 1.34,
-    "delta": 2.56
-   },
-   "symbol": "RBLX"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 22.72,
-   "change_pct": -0.22,
-   "rvol": 1.15,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.12,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.07,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.27,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.22,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": 0.15,
-    "b3": 0.62,
-    "b2": 0.49,
-    "b1": 0.49,
-    "delta": 0.34
-   },
-   "symbol": "DBB"
+   "symbol": "MAGS",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -2094,48 +2082,92 @@
     "b1": 1.55,
     "delta": -0.48
    },
-   "symbol": "CRES.BA"
+   "symbol": "CRES.BA",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
-   "close": 77.6,
-   "change_pct": -1.54,
-   "rvol": 1.13,
+   "close": 59.74,
+   "change_pct": 4.62,
+   "rvol": 1.15,
    "high_volume": false,
    "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
     "dir": null,
-    "pct": 4.47,
+    "pct": 1.24,
     "date": "09/11"
    },
    "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.26,
+    "pattern": null,
+    "dir": null,
+    "pct": -6.39,
     "date": "16/11"
    },
    "sem2": {
     "pattern": null,
     "dir": null,
-    "pct": 5.87,
+    "pct": 22.82,
     "date": "23/11"
    },
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": -1.54,
+    "pct": 4.62,
     "date": "2026-12-04"
    },
    "beta": {
-    "b4": 1.83,
-    "b3": 1.25,
-    "b2": 1.19,
-    "b1": 1.2,
-    "delta": -0.63
+    "b4": -1.22,
+    "b3": 0.54,
+    "b2": 1.33,
+    "b1": 1.34,
+    "delta": 2.56
    },
-   "symbol": "JMOM"
+   "symbol": "RBLX",
+   "sector": "GROWTH - ESPECULATIVO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 22.72,
+   "change_pct": -0.22,
+   "rvol": 1.15,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.12,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.07,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.27,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.22,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.15,
+    "b3": 0.62,
+    "b2": 0.49,
+    "b1": 0.49,
+    "delta": 0.34
+   },
+   "symbol": "DBB",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -2176,7 +2208,50 @@
     "b1": 1.06,
     "delta": 0.1
    },
-   "symbol": "VIST"
+   "symbol": "VIST",
+   "sector": "ARGENTINA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 77.6,
+   "change_pct": -1.54,
+   "rvol": 1.13,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.47,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.26,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.87,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.54,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.83,
+    "b3": 1.25,
+    "b2": 1.19,
+    "b1": 1.2,
+    "delta": -0.63
+   },
+   "symbol": "JMOM",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -2217,7 +2292,8 @@
     "b1": 1.21,
     "delta": -0.28
    },
-   "symbol": "GGAL.BA"
+   "symbol": "GGAL.BA",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -2258,7 +2334,8 @@
     "b1": 1.68,
     "delta": 0.19
    },
-   "symbol": "GGAL"
+   "symbol": "GGAL",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -2299,7 +2376,8 @@
     "b1": -7.98,
     "delta": 3.75
    },
-   "symbol": "SOXS"
+   "symbol": "SOXS",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -2340,7 +2418,8 @@
     "b1": 1.37,
     "delta": -0.31
    },
-   "symbol": "NOW"
+   "symbol": "NOW",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -2381,7 +2460,8 @@
     "b1": 0.64,
     "delta": -3.27
    },
-   "symbol": "PANW"
+   "symbol": "PANW",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -2422,7 +2502,8 @@
     "b1": 0.16,
     "delta": 0.4
    },
-   "symbol": "KO"
+   "symbol": "KO",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -2463,7 +2544,8 @@
     "b1": 0.74,
     "delta": 0.3
    },
-   "symbol": "RSP"
+   "symbol": "RSP",
+   "sector": "ETFS DE RENTA VARIABLE"
   },
   {
    "date": "2026-12-04",
@@ -2504,7 +2586,8 @@
     "b1": 1.32,
     "delta": 0.04
    },
-   "symbol": "IEMG"
+   "symbol": "IEMG",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -2545,53 +2628,13 @@
     "b1": 0.61,
     "delta": 0.19
    },
-   "symbol": "MSFT"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 3783.3,
-   "change_pct": 0.33,
-   "rvol": 0.99,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -4.63,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.54,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.53,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.33,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": -1.01,
-    "b3": 0.5,
-    "b2": 0.61,
-    "b1": 0.63,
-    "delta": 1.64
-   },
-   "symbol": "GC=F"
+   "symbol": "MSFT",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-06",
-   "close": 1444.12,
-   "change_pct": 8.75,
+   "close": 1435.0,
+   "change_pct": 8.07,
    "rvol": 0.99,
    "high_volume": false,
    "categoria": "neutra",
@@ -2617,7 +2660,7 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 8.75,
+    "pct": 8.07,
     "date": "2026-12-06"
    },
    "beta": {
@@ -2627,7 +2670,8 @@
     "b1": 0.03,
     "delta": 0.62
    },
-   "symbol": "ETH-USD"
+   "symbol": "ETH-USD",
+   "sector": "CRIPTOMONEDAS"
   },
   {
    "date": "2026-12-04",
@@ -2668,7 +2712,8 @@
     "b1": 2.31,
     "delta": -1.71
    },
-   "symbol": "KLAC"
+   "symbol": "KLAC",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -2709,7 +2754,8 @@
     "b1": 1.17,
     "delta": 0.1
    },
-   "symbol": "MS"
+   "symbol": "MS",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -2750,7 +2796,8 @@
     "b1": 0.99,
     "delta": -0.02
    },
-   "symbol": "IVV"
+   "symbol": "IVV",
+   "sector": "ETFS DE RENTA VARIABLE"
   },
   {
    "date": "2026-12-04",
@@ -2791,7 +2838,8 @@
     "b1": 1.59,
     "delta": 0.39
    },
-   "symbol": "XME"
+   "symbol": "XME",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -2832,7 +2880,8 @@
     "b1": 2.22,
     "delta": -1.65
    },
-   "symbol": "SOXX"
+   "symbol": "SOXX",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -2873,7 +2922,8 @@
     "b1": 1.11,
     "delta": -1.2
    },
-   "symbol": "CSCO"
+   "symbol": "CSCO",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -2914,7 +2964,8 @@
     "b1": 1.98,
     "delta": -0.11
    },
-   "symbol": "METR.BA"
+   "symbol": "METR.BA",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -2955,7 +3006,8 @@
     "b1": 1.84,
     "delta": -0.99
    },
-   "symbol": "EWY"
+   "symbol": "EWY",
+   "sector": "ETFS DE RENTA VARIABLE"
   },
   {
    "date": "2026-12-04",
@@ -2996,7 +3048,8 @@
     "b1": 1.44,
     "delta": 3.59
    },
-   "symbol": "GDX"
+   "symbol": "GDX",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -3037,7 +3090,8 @@
     "b1": 2.95,
     "delta": -2.77
    },
-   "symbol": "MU"
+   "symbol": "MU",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -3078,7 +3132,8 @@
     "b1": 0.12,
     "delta": 0.28
    },
-   "symbol": "PG"
+   "symbol": "PG",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -3119,7 +3174,8 @@
     "b1": 1.24,
     "delta": 1.95
    },
-   "symbol": "SLV"
+   "symbol": "SLV",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -3160,12 +3216,13 @@
     "b1": 1.0,
     "delta": 0.0
    },
-   "symbol": "^GSPC"
+   "symbol": "^GSPC",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-06",
-   "close": 46696.16,
-   "change_pct": 8.55,
+   "close": 46277.89,
+   "change_pct": 7.58,
    "rvol": 0.92,
    "high_volume": false,
    "categoria": "neutra",
@@ -3191,17 +3248,18 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 8.55,
+    "pct": 7.58,
     "date": "2026-12-06"
    },
    "beta": {
     "b4": -0.48,
     "b3": 0.31,
     "b2": 0.19,
-    "b1": 0.13,
-    "delta": 0.61
+    "b1": 0.12,
+    "delta": 0.6
    },
-   "symbol": "BTC-USD"
+   "symbol": "BTC-USD",
+   "sector": "CRIPTOMONEDAS"
   },
   {
    "date": "2026-12-04",
@@ -3242,7 +3300,8 @@
     "b1": 0.91,
     "delta": 0.57
    },
-   "symbol": "JPM"
+   "symbol": "JPM",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -3283,7 +3342,8 @@
     "b1": 0.83,
     "delta": 0.61
    },
-   "symbol": "UBER"
+   "symbol": "UBER",
+   "sector": "GROWTH - ESPECULATIVO"
   },
   {
    "date": "2026-12-04",
@@ -3324,7 +3384,8 @@
     "b1": 2.41,
     "delta": 2.07
    },
-   "symbol": "NVDA"
+   "symbol": "NVDA",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -3365,7 +3426,8 @@
     "b1": -0.06,
     "delta": -0.38
    },
-   "symbol": "TJX"
+   "symbol": "TJX",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -3406,7 +3468,8 @@
     "b1": 1.73,
     "delta": -0.15
    },
-   "symbol": "META"
+   "symbol": "META",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -3447,7 +3510,8 @@
     "b1": 1.66,
     "delta": -2.49
    },
-   "symbol": "AVGO"
+   "symbol": "AVGO",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -3488,7 +3552,8 @@
     "b1": 3.33,
     "delta": -3.26
    },
-   "symbol": "MRVL"
+   "symbol": "MRVL",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -3529,7 +3594,8 @@
     "b1": 0.7,
     "delta": 0.56
    },
-   "symbol": "XLF"
+   "symbol": "XLF",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -3570,7 +3636,8 @@
     "b1": 0.62,
     "delta": -0.08
    },
-   "symbol": "RTX"
+   "symbol": "RTX",
+   "sector": "ESPACIO / DEFENSA / INDUSTRIAL"
   },
   {
    "date": "2026-12-04",
@@ -3611,7 +3678,8 @@
     "b1": 1.34,
     "delta": 0.04
    },
-   "symbol": "EEM"
+   "symbol": "EEM",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -3652,7 +3720,8 @@
     "b1": 2.17,
     "delta": -2.02
    },
-   "symbol": "INTC"
+   "symbol": "INTC",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -3693,7 +3762,8 @@
     "b1": 1.26,
     "delta": -0.84
    },
-   "symbol": "IGV"
+   "symbol": "IGV",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -3734,7 +3804,8 @@
     "b1": 0.44,
     "delta": -0.74
    },
-   "symbol": "SOYB"
+   "symbol": "SOYB",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -3775,7 +3846,8 @@
     "b1": 2.93,
     "delta": 2.88
    },
-   "symbol": "IREN"
+   "symbol": "IREN",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -3816,7 +3888,8 @@
     "b1": 0.18,
     "delta": -0.55
    },
-   "symbol": "WEAT"
+   "symbol": "WEAT",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -3857,7 +3930,8 @@
     "b1": 1.64,
     "delta": -0.92
    },
-   "symbol": "CEPU"
+   "symbol": "CEPU",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -3898,7 +3972,8 @@
     "b1": 2.14,
     "delta": -0.82
    },
-   "symbol": "SMH"
+   "symbol": "SMH",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -3939,48 +4014,8 @@
     "b1": 0.35,
     "delta": 0.19
    },
-   "symbol": "XLU"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 83.15,
-   "change_pct": -1.43,
-   "rvol": 0.8,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -2.5,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.17,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.07,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.43,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": -0.47,
-    "b3": 0.45,
-    "b2": 0.21,
-    "b1": 0.25,
-    "delta": 0.72
-   },
-   "symbol": "CL=F"
+   "symbol": "XLU",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -4021,7 +4056,8 @@
     "b1": 1.93,
     "delta": -0.92
    },
-   "symbol": "CAT"
+   "symbol": "CAT",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -4062,7 +4098,8 @@
     "b1": 0.2,
     "delta": 0.28
    },
-   "symbol": "WMT"
+   "symbol": "WMT",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -4103,7 +4140,8 @@
     "b1": 2.85,
     "delta": 0.12
    },
-   "symbol": "NBIS"
+   "symbol": "NBIS",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -4144,7 +4182,8 @@
     "b1": 1.25,
     "delta": 3.15
    },
-   "symbol": "XPEV"
+   "symbol": "XPEV",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -4185,7 +4224,8 @@
     "b1": 0.65,
     "delta": 0.53
    },
-   "symbol": "AMZN"
+   "symbol": "AMZN",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -4226,7 +4266,8 @@
     "b1": 0.28,
     "delta": 0.81
    },
-   "symbol": "PEP"
+   "symbol": "PEP",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -4267,7 +4308,8 @@
     "b1": 2.14,
     "delta": -0.34
    },
-   "symbol": "SHOP"
+   "symbol": "SHOP",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -4308,7 +4350,8 @@
     "b1": 1.54,
     "delta": -0.91
    },
-   "symbol": "GEV"
+   "symbol": "GEV",
+   "sector": "ESPACIO / DEFENSA / INDUSTRIAL"
   },
   {
    "date": "2026-12-04",
@@ -4349,7 +4392,8 @@
     "b1": 1.88,
     "delta": 0.65
    },
-   "symbol": "SCCO"
+   "symbol": "SCCO",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -4390,7 +4434,8 @@
     "b1": 0.93,
     "delta": 0.11
    },
-   "symbol": "GOOG"
+   "symbol": "GOOG",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -4431,7 +4476,8 @@
     "b1": 2.63,
     "delta": -0.15
    },
-   "symbol": "SKHY"
+   "symbol": "SKHY",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -4472,7 +4518,8 @@
     "b1": 0.29,
     "delta": 1.27
    },
-   "symbol": "SBUX"
+   "symbol": "SBUX",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -4513,7 +4560,8 @@
     "b1": 0.33,
     "delta": -0.53
    },
-   "symbol": "DBA"
+   "symbol": "DBA",
+   "sector": "COMMODITIES"
   },
   {
    "date": "2026-12-04",
@@ -4554,7 +4602,8 @@
     "b1": 0.58,
     "delta": 0.05
    },
-   "symbol": "AAPL"
+   "symbol": "AAPL",
+   "sector": "MAG7 + ETF"
   },
   {
    "date": "2026-12-04",
@@ -4595,7 +4644,8 @@
     "b1": 2.32,
     "delta": -2.8
    },
-   "symbol": "AMD"
+   "symbol": "AMD",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -4636,7 +4686,8 @@
     "b1": 1.35,
     "delta": 0.77
    },
-   "symbol": "UNH"
+   "symbol": "UNH",
+   "sector": "SALUD"
   },
   {
    "date": "2026-12-04",
@@ -4677,48 +4728,8 @@
     "b1": 2.19,
     "delta": -1.18
    },
-   "symbol": "NU"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 91.63,
-   "change_pct": -1.41,
-   "rvol": 0.76,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -2.52,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.41,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.1,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.41,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": 0.95,
-    "b3": 0.66,
-    "b2": 0.55,
-    "b1": 0.57,
-    "delta": -0.38
-   },
-   "symbol": "BZ=F"
+   "symbol": "NU",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -4759,7 +4770,8 @@
     "b1": 1.16,
     "delta": -0.3
    },
-   "symbol": "C"
+   "symbol": "C",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -4800,7 +4812,8 @@
     "b1": -1.36,
     "delta": 0.52
    },
-   "symbol": "PSQ"
+   "symbol": "PSQ",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -4841,48 +4854,8 @@
     "b1": 2.25,
     "delta": -0.16
    },
-   "symbol": "TSM"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 190.62,
-   "change_pct": 1.37,
-   "rvol": 0.73,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.55,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.47,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.02,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.37,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": 0.83,
-    "b3": 0.9,
-    "b2": 0.75,
-    "b1": 0.77,
-    "delta": -0.06
-   },
-   "symbol": "PM"
+   "symbol": "TSM",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -4923,7 +4896,50 @@
     "b1": 1.76,
     "delta": 0.46
    },
-   "symbol": "COME.BA"
+   "symbol": "COME.BA",
+   "sector": "ARGENTINA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 190.62,
+   "change_pct": 1.37,
+   "rvol": 0.73,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.55,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.47,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.02,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.37,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.83,
+    "b3": 0.9,
+    "b2": 0.75,
+    "b1": 0.77,
+    "delta": -0.06
+   },
+   "symbol": "PM",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -4964,7 +4980,8 @@
     "b1": -0.13,
     "delta": 1.58
    },
-   "symbol": "MCD"
+   "symbol": "MCD",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -5005,7 +5022,8 @@
     "b1": 1.67,
     "delta": -1.47
    },
-   "symbol": "PAGS"
+   "symbol": "PAGS",
+   "sector": "FINTECH"
   },
   {
    "date": "2026-12-04",
@@ -5046,7 +5064,8 @@
     "b1": 0.16,
     "delta": 1.07
    },
-   "symbol": "WELL"
+   "symbol": "WELL",
+   "sector": "SALUD"
   },
   {
    "date": "2026-12-04",
@@ -5087,7 +5106,8 @@
     "b1": 0.21,
     "delta": 1.04
    },
-   "symbol": "CAH"
+   "symbol": "CAH",
+   "sector": "SALUD"
   },
   {
    "date": "2026-12-04",
@@ -5128,7 +5148,8 @@
     "b1": 0.1,
     "delta": 1.24
    },
-   "symbol": "TMUS"
+   "symbol": "TMUS",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -5169,7 +5190,8 @@
     "b1": 0.83,
     "delta": -0.72
    },
-   "symbol": "XLE"
+   "symbol": "XLE",
+   "sector": "ENERGÍA / NUCLEAR / ELÉCTRICAS"
   },
   {
    "date": "2026-12-04",
@@ -5210,7 +5232,8 @@
     "b1": 0.69,
     "delta": 0.79
    },
-   "symbol": "V"
+   "symbol": "V",
+   "sector": "BANCOS Y PAGOS"
   },
   {
    "date": "2026-12-04",
@@ -5251,7 +5274,8 @@
     "b1": 1.78,
     "delta": 2.05
    },
-   "symbol": "UPST"
+   "symbol": "UPST",
+   "sector": "FINTECH"
   },
   {
    "date": "2026-12-04",
@@ -5292,7 +5316,8 @@
     "b1": 0.28,
     "delta": 1.11
    },
-   "symbol": "VOD"
+   "symbol": "VOD",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -5333,7 +5358,8 @@
     "b1": -0.27,
     "delta": 0.48
    },
-   "symbol": "PDD"
+   "symbol": "PDD",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -5374,7 +5400,8 @@
     "b1": 3.22,
     "delta": -0.5
    },
-   "symbol": "ASTS"
+   "symbol": "ASTS",
+   "sector": "ESPACIO / DEFENSA / INDUSTRIAL"
   },
   {
    "date": "2026-12-04",
@@ -5415,7 +5442,8 @@
     "b1": 2.65,
     "delta": -1.7
    },
-   "symbol": "PLTR"
+   "symbol": "PLTR",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -5456,7 +5484,8 @@
     "b1": 2.86,
     "delta": -2.7
    },
-   "symbol": "DELL"
+   "symbol": "DELL",
+   "sector": "HARDWARE Y SEMICONDUCTORES"
   },
   {
    "date": "2026-12-04",
@@ -5497,7 +5526,8 @@
     "b1": -0.03,
     "delta": 0.06
    },
-   "symbol": "TGT"
+   "symbol": "TGT",
+   "sector": "DEFENSIVOS Y CONSUMO"
   },
   {
    "date": "2026-12-04",
@@ -5538,7 +5568,8 @@
     "b1": 2.64,
     "delta": -1.29
    },
-   "symbol": "HUT"
+   "symbol": "HUT",
+   "sector": "CRIPTO MINERAS Y DATA CENTERS"
   },
   {
    "date": "2026-12-04",
@@ -5579,7 +5610,8 @@
     "b1": 1.32,
     "delta": 4.23
    },
-   "symbol": "MUX"
+   "symbol": "MUX",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -5620,7 +5652,8 @@
     "b1": 1.93,
     "delta": -2.36
    },
-   "symbol": "STNE"
+   "symbol": "STNE",
+   "sector": "FINTECH"
   },
   {
    "date": "2026-12-04",
@@ -5661,7 +5694,8 @@
     "b1": 1.71,
     "delta": 1.2
    },
-   "symbol": "COPX"
+   "symbol": "COPX",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -5702,7 +5736,8 @@
     "b1": 1.48,
     "delta": -0.48
    },
-   "symbol": "MELI"
+   "symbol": "MELI",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -5743,7 +5778,8 @@
     "b1": 1.01,
     "delta": -0.06
    },
-   "symbol": "ESGU"
+   "symbol": "ESGU",
+   "sector": "ETFS DE RENTA VARIABLE"
   },
   {
    "date": "2026-12-04",
@@ -5784,7 +5820,8 @@
     "b1": 2.13,
     "delta": -1.17
    },
-   "symbol": "TWLO"
+   "symbol": "TWLO",
+   "sector": "SOFTWARE / IA EMPRESARIAL"
   },
   {
    "date": "2026-12-04",
@@ -5825,7 +5862,8 @@
     "b1": 1.78,
     "delta": -1.77
    },
-   "symbol": "VST"
+   "symbol": "VST",
+   "sector": "ENERGÍA / NUCLEAR / ELÉCTRICAS"
   },
   {
    "date": "2026-12-04",
@@ -5866,7 +5904,8 @@
     "b1": 0.9,
     "delta": 4.15
    },
-   "symbol": "GFI"
+   "symbol": "GFI",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -5907,7 +5946,8 @@
     "b1": 2.33,
     "delta": -1.44
    },
-   "symbol": "GLW"
+   "symbol": "GLW",
+   "sector": "METALES Y MINERÍA"
   },
   {
    "date": "2026-12-04",
@@ -5948,7 +5988,8 @@
     "b1": 0.96,
     "delta": 3.49
    },
-   "symbol": "BABA"
+   "symbol": "BABA",
+   "sector": "E-COMMERCE"
   },
   {
    "date": "2026-12-04",
@@ -5989,7 +6030,8 @@
     "b1": 1.78,
     "delta": -0.06
    },
-   "symbol": "EWZ"
+   "symbol": "EWZ",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -6030,7 +6072,8 @@
     "b1": 0.98,
     "delta": 1.87
    },
-   "symbol": "ICLN"
+   "symbol": "ICLN",
+   "sector": "ETFS DE RENTA VARIABLE"
   },
   {
    "date": "2026-12-04",
@@ -6071,7 +6114,8 @@
     "b1": -0.83,
     "delta": 0.38
    },
-   "symbol": "SH.BA"
+   "symbol": "SH.BA",
+   "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
    "date": "2026-12-04",
@@ -6112,7 +6156,8 @@
     "b1": 1.68,
     "delta": 0.34
    },
-   "symbol": "EDN"
+   "symbol": "EDN",
+   "sector": "ARGENTINA"
   },
   {
    "date": "2026-12-04",
@@ -6153,7 +6198,8 @@
     "b1": 2.17,
     "delta": -1.78
    },
-   "symbol": "NTRA"
+   "symbol": "NTRA",
+   "sector": "SALUD"
   },
   {
    "date": "2026-12-04",
@@ -6194,7 +6240,8 @@
     "b1": 1.26,
     "delta": 0.23
    },
-   "symbol": "ILF"
+   "symbol": "ILF",
+   "sector": "ETFS DE RENTA VARIABLE"
   },
   {
    "date": "2026-12-04",
@@ -6235,89 +6282,50 @@
     "b1": 1.6,
     "delta": -1.54
    },
-   "symbol": "NU.BA"
+   "symbol": "NU.BA",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-06",
-   "close": 5.7,
-   "change_pct": 0.74,
-   "rvol": null,
-   "high_volume": false,
-   "categoria": "negativa",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.49,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.19,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -4.77,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.74,
-    "date": "2026-12-06"
-   },
-   "beta": {
-    "b4": -0.37,
-    "b3": -0.47,
-    "b2": -0.6,
-    "b1": -0.61,
-    "delta": -0.24
-   },
-   "symbol": "USDBRL=X"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 21.67,
-   "change_pct": 17.39,
-   "rvol": null,
+   "close": 3783.3,
+   "change_pct": 0.0,
+   "rvol": 0.01,
    "high_volume": false,
    "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -24.73,
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -4.63,
     "date": "09/11"
    },
    "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": 85.96,
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.54,
     "date": "16/11"
    },
    "sem2": {
     "pattern": null,
     "dir": null,
-    "pct": -33.66,
+    "pct": 3.53,
     "date": "23/11"
    },
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 17.39,
-    "date": "2026-12-04"
+    "pct": 0.0,
+    "date": "2026-12-06"
    },
    "beta": {
-    "b4": -10.39,
-    "b3": -9.87,
-    "b2": -8.93,
-    "b1": -8.97,
-    "delta": 1.42
+    "b4": -1.01,
+    "b3": 0.5,
+    "b2": 0.61,
+    "b1": 0.63,
+    "delta": 1.64
    },
-   "symbol": "^VIX"
+   "symbol": "GC=F",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-06",
@@ -6358,12 +6366,13 @@
     "b1": 0.02,
     "delta": -0.11
    },
-   "symbol": "ARS=X"
+   "symbol": "ARS=X",
+   "sector": "FOREX"
   },
   {
-   "date": "2026-12-04",
-   "close": 104.9,
-   "change_pct": -0.13,
+   "date": "2026-12-06",
+   "close": 104.97,
+   "change_pct": 0.07,
    "rvol": null,
    "high_volume": false,
    "categoria": "neutra",
@@ -6389,8 +6398,8 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": -0.13,
-    "date": "2026-12-04"
+    "pct": 0.07,
+    "date": "2026-12-06"
    },
    "beta": {
     "b4": 0.19,
@@ -6399,12 +6408,55 @@
     "b1": 0.02,
     "delta": -0.17
    },
-   "symbol": "DX-Y.NYB"
+   "symbol": "DX-Y.NYB",
+   "sector": "FOREX"
   },
   {
-   "date": "2026-12-04",
-   "close": 160.93,
-   "change_pct": 0.22,
+   "date": "2026-12-06",
+   "close": 5.68,
+   "change_pct": 0.46,
+   "rvol": null,
+   "high_volume": false,
+   "categoria": "negativa",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.49,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.19,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -4.77,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.46,
+    "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": -0.37,
+    "b3": -0.47,
+    "b2": -0.6,
+    "b1": -0.61,
+    "delta": -0.24
+   },
+   "symbol": "USDBRL=X",
+   "sector": "FOREX"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 160.66,
+   "change_pct": -0.17,
    "rvol": null,
    "high_volume": false,
    "categoria": "neutra",
@@ -6430,8 +6482,8 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 0.22,
-    "date": "2026-12-04"
+    "pct": -0.17,
+    "date": "2026-12-06"
    },
    "beta": {
     "b4": 0.13,
@@ -6440,12 +6492,13 @@
     "b1": 0.1,
     "delta": -0.03
    },
-   "symbol": "JPY=X"
+   "symbol": "JPY=X",
+   "sector": "FOREX"
   },
   {
    "date": "2026-12-06",
    "close": 1.08,
-   "change_pct": 0.1,
+   "change_pct": 0.13,
    "rvol": null,
    "high_volume": false,
    "categoria": "neutra",
@@ -6471,7 +6524,7 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 0.1,
+    "pct": 0.13,
     "date": "2026-12-06"
    },
    "beta": {
@@ -6481,12 +6534,139 @@
     "b1": -0.02,
     "delta": 0.17
    },
-   "symbol": "EURUSD=X"
+   "symbol": "EURUSD=X",
+   "sector": "FOREX"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 91.63,
+   "change_pct": 0.0,
+   "rvol": 0.0,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -2.52,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.41,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.1,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.0,
+    "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": 0.95,
+    "b3": 0.66,
+    "b2": 0.55,
+    "b1": 0.57,
+    "delta": -0.38
+   },
+   "symbol": "BZ=F",
+   "sector": "ÍNDICES Y MACRO"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 83.15,
+   "change_pct": 0.0,
+   "rvol": 0.0,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -2.5,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.17,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.07,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.0,
+    "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": -0.47,
+    "b3": 0.45,
+    "b2": 0.21,
+    "b1": 0.25,
+    "delta": 0.72
+   },
+   "symbol": "CL=F",
+   "sector": "ÍNDICES Y MACRO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 21.67,
+   "change_pct": 17.39,
+   "rvol": null,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -24.73,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": 85.96,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -33.66,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 17.39,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -10.39,
+    "b3": -9.87,
+    "b2": -8.93,
+    "b1": -8.97,
+    "delta": 1.42
+   },
+   "symbol": "^VIX",
+   "sector": "ÍNDICES Y MACRO"
   }
  ],
  "errors": [
+  "^MERV",
   "ANT",
-  "BCOM",
-  "^MERV"
+  "BCOM"
  ]
 }
