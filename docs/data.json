@@ -1,1 +1,108 @@
-{"updated": null, "asof": null, "total": 0, "con_senal": 0, "items": [], "errors": []}
+{
+ "updated": "2026-12-06T20:35:05+00:00",
+ "asof": "2026-12-04",
+ "total": 11,
+ "con_senal": 0,
+ "items": [
+  {
+   "date": "2026-12-04",
+   "close": 33.25,
+   "change_pct": 2.37,
+   "pattern": null,
+   "rvol": 1.78,
+   "high_volume": true,
+   "symbol": "YPF"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 27.37,
+   "change_pct": 3.99,
+   "pattern": null,
+   "rvol": 1.11,
+   "high_volume": false,
+   "symbol": "GGAL"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 95.72,
+   "change_pct": 0.92,
+   "pattern": null,
+   "rvol": 1.03,
+   "high_volume": false,
+   "symbol": "KO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 450.0,
+   "change_pct": -3.66,
+   "pattern": null,
+   "rvol": 1.0,
+   "high_volume": false,
+   "symbol": "MSFT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 410.65,
+   "change_pct": -3.32,
+   "pattern": null,
+   "rvol": 0.91,
+   "high_volume": false,
+   "symbol": "TSLA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 138.81,
+   "change_pct": -7.81,
+   "pattern": null,
+   "rvol": 0.9,
+   "high_volume": false,
+   "symbol": "NVDA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 625.7,
+   "change_pct": -0.29,
+   "pattern": null,
+   "rvol": 0.87,
+   "high_volume": false,
+   "symbol": "META"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 254.52,
+   "change_pct": -1.65,
+   "pattern": null,
+   "rvol": 0.79,
+   "high_volume": false,
+   "symbol": "AMZN"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 345.87,
+   "change_pct": -0.28,
+   "pattern": null,
+   "rvol": 0.77,
+   "high_volume": false,
+   "symbol": "AAPL"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 285.39,
+   "change_pct": -2.17,
+   "pattern": null,
+   "rvol": 0.75,
+   "high_volume": false,
+   "symbol": "GOOGL"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1479.54,
+   "change_pct": -1.13,
+   "pattern": null,
+   "rvol": 0.62,
+   "high_volume": false,
+   "symbol": "MELI"
+  }
+ ],
+ "errors": []
+}
