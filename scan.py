@@ -1,4 +1,4 @@
-"""Escaner multi-temporal de velas y Rolling Beta semanal (12 semanas vs S&P 500)."""
+"""Escaner multi-temporal de velas, categorias tematicas y Rolling Beta semanal."""
 import json
 import sys
 import time
@@ -10,17 +10,25 @@ import pandas as pd
 
 RAIZ = Path(__file__).parent
 MIN_RVOL = 1.2
-VENTANA_BETA = 12  # Semanas para el calculo del Rolling Beta
+VENTANA_BETA = 12
 
-
-def leer_simbolos(ruta):
-    simbolos = []
+def leer_simbolos_categorizados(ruta):
+    """Devuelve lista de tuplas (simbolo, sector) leyendo encabezados ###."""
+    resultado = []
+    vistos = set()
+    sector_actual = "GENERAL"
     for linea in Path(ruta).read_text(encoding="utf-8").splitlines():
-        linea = linea.split("#")[0].strip()
-        if linea and linea.upper() not in simbolos:
-            simbolos.append(linea.upper())
-    return simbolos
-
+        txt = linea.strip()
+        if not txt:
+            continue
+        if txt.startswith("###"):
+            sector_actual = txt.lstrip("#").strip().upper()
+            continue
+        sim = txt.split("#")[0].strip().upper()
+        if sim and sim not in vistos:
+            vistos.add(sim)
+            resultado.append((sim, sector_actual))
+    return resultado
 
 def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
     if i < 10:
@@ -75,9 +83,7 @@ def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
 
     return {"pattern": patron, "dir": direccion, "pct": round(cambio, 2)}
 
-
 def calcular_rolling_beta(df_w, ret_bench):
-    """Calcula el Beta movil de 12 semanas para Sem 4, Sem 3, Sem 2 y Ultima semana."""
     ret_act = df_w["Close"].pct_change().dropna()
     alineado = pd.DataFrame({"act": ret_act, "mkt": ret_bench}).dropna()
     if len(alineado) < VENTANA_BETA + 4:
@@ -96,7 +102,6 @@ def calcular_rolling_beta(df_w, ret_bench):
     b1 = round(float(beta_serie.iloc[-1]), 2)
     delta = round(b1 - b4, 2)
     return {"b4": b4, "b3": b3, "b2": b2, "b1": b1, "delta": delta}
-
 
 def analizar_activo(df_d, df_w, ret_bench):
     df_d = df_d.dropna(subset=["Open", "High", "Low", "Close"]).copy()
@@ -122,7 +127,6 @@ def analizar_activo(df_d, df_w, ret_bench):
     sem2 = evaluar_vela(ow, hw, lw, cw, vw, nw - 2, es_semanal=True)
     sem2["date"] = df_w.index[-2].strftime("%d/%m")
 
-    # Clasificacion de categoria (prioriza ultima vela, luego semana 2)
     dir_principal = ult_vela["dir"] or sem2["dir"]
     if dir_principal == "up":
         categoria = "positiva"
@@ -148,7 +152,6 @@ def analizar_activo(df_d, df_w, ret_bench):
         "beta": beta_info,
     }
 
-
 def bajar(simbolo):
     import yfinance as yf
 
@@ -161,18 +164,21 @@ def bajar(simbolo):
     df_w.index = pd.to_datetime(df_w.index).tz_localize(None)
     return df_d, df_w
 
-
 def main():
     import yfinance as yf
 
-    # Benchmark S&P 500 para Rolling Beta
     df_bench = yf.Ticker("^GSPC").history(period="1y", interval="1wk", auto_adjust=False)
     df_bench.index = pd.to_datetime(df_bench.index).tz_localize(None)
     ret_bench = df_bench["Close"].pct_change().dropna()
 
-    simbolos = leer_simbolos(RAIZ / "tickers.txt")
+    entradas = leer_simbolos_categorizados(RAIZ / "tickers.txt")
+    sectores_orden = []
+    for _, sec in entradas:
+        if sec not in sectores_orden:
+            sectores_orden.append(sec)
+
     items, errores = [], []
-    for s in simbolos:
+    for s, sec in entradas:
         try:
             datos = bajar(s)
             res = analizar_activo(*datos, ret_bench) if datos is not None else None
@@ -183,6 +189,7 @@ def main():
             errores.append(s)
         else:
             res["symbol"] = s
+            res["sector"] = sec
             items.append(res)
         time.sleep(0.35)
 
@@ -191,7 +198,8 @@ def main():
     salida = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "asof": max((x["date"] for x in items), default=None),
-        "total": len(simbolos),
+        "total": len(entradas),
+        "sectores": sectores_orden,
         "positivas": sum(1 for x in items if x["categoria"] == "positiva"),
         "negativas": sum(1 for x in items if x["categoria"] == "negativa"),
         "items": items,
@@ -199,8 +207,7 @@ def main():
     }
     (RAIZ / "docs").mkdir(exist_ok=True)
     (RAIZ / "docs" / "data.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(items)} analizados | Positivas: {salida['positivas']} | Negativas: {salida['negativas']}")
-
+    print(f"{len(items)} analizados en {len(sectores_orden)} sectores")
 
 if __name__ == "__main__":
     main()
