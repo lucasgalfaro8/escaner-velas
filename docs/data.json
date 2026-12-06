@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T21:27:16+00:00",
+ "updated": "2026-12-06T21:40:01+00:00",
  "asof": "2026-12-06",
  "total": 161,
- "con_senal": 32,
- "con_senal_4t": 129,
+ "positivas": 13,
+ "negativas": 30,
  "items": [
   {
    "date": "2026-12-04",
@@ -11,7 +11,7 @@
    "change_pct": -6.4,
    "rvol": 3.07,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -37,6 +37,13 @@
     "pct": -6.4,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.78,
+    "b3": 2.33,
+    "b2": 2.23,
+    "b1": 2.13,
+    "delta": 1.35
+   },
    "symbol": "AI"
   },
   {
@@ -45,7 +52,7 @@
    "change_pct": 8.75,
    "rvol": 3.04,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "positiva",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -71,6 +78,13 @@
     "pct": 8.75,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.35,
+    "b3": 1.98,
+    "b2": 1.99,
+    "b1": 2.0,
+    "delta": -0.35
+   },
    "symbol": "SUPV.BA"
   },
   {
@@ -79,7 +93,7 @@
    "change_pct": -9.24,
    "rvol": 2.38,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": "Caída fuerte",
@@ -105,6 +119,13 @@
     "pct": -9.24,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.16,
+    "b3": 2.64,
+    "b2": 2.15,
+    "b1": 2.09,
+    "delta": 1.93
+   },
    "symbol": "MSTR"
   },
   {
@@ -113,7 +134,7 @@
    "change_pct": -11.26,
    "rvol": 2.01,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -139,6 +160,13 @@
     "pct": -11.26,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.76,
+    "b3": 1.56,
+    "b2": 2.27,
+    "b1": 2.36,
+    "delta": 4.12
+   },
    "symbol": "RGTI"
   },
   {
@@ -147,7 +175,7 @@
    "change_pct": -9.44,
    "rvol": 1.87,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -173,6 +201,13 @@
     "pct": -9.44,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.86,
+    "b3": 2.27,
+    "b2": 1.96,
+    "b1": 1.94,
+    "delta": -0.92
+   },
    "symbol": "ORCL"
   },
   {
@@ -181,7 +216,7 @@
    "change_pct": -6.22,
    "rvol": 1.64,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": "Caída fuerte",
@@ -207,6 +242,13 @@
     "pct": -6.22,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.79,
+    "b3": 1.75,
+    "b2": 1.63,
+    "b1": 1.6,
+    "delta": 0.81
+   },
    "symbol": "COIN"
   },
   {
@@ -215,7 +257,7 @@
    "change_pct": 8.73,
    "rvol": 1.51,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "positiva",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -241,6 +283,13 @@
     "pct": 8.73,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.27,
+    "b3": 2.42,
+    "b2": 2.4,
+    "b1": 2.41,
+    "delta": 0.14
+   },
    "symbol": "SUPV"
   },
   {
@@ -249,7 +298,7 @@
    "change_pct": -5.01,
    "rvol": 1.13,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -275,6 +324,13 @@
     "pct": -5.01,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.85,
+    "b3": 1.23,
+    "b2": 1.02,
+    "b1": 1.06,
+    "delta": -1.79
+   },
    "symbol": "^KS11"
   },
   {
@@ -283,7 +339,7 @@
    "change_pct": -7.08,
    "rvol": 1.12,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -309,6 +365,13 @@
     "pct": -7.08,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 5.37,
+    "b3": 2.23,
+    "b2": 1.45,
+    "b1": 1.48,
+    "delta": -3.89
+   },
    "symbol": "TQQQ.BA"
   },
   {
@@ -317,7 +380,7 @@
    "change_pct": -4.0,
    "rvol": 1.08,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": "Caída fuerte",
@@ -343,6 +406,13 @@
     "pct": -4.0,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.88,
+    "b3": 0.63,
+    "b2": 1.47,
+    "b1": 1.43,
+    "delta": 3.31
+   },
    "symbol": "NIO"
   },
   {
@@ -351,7 +421,7 @@
    "change_pct": -4.1,
    "rvol": 1.04,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -377,6 +447,13 @@
     "pct": -4.1,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.85,
+    "b3": 1.65,
+    "b2": 1.34,
+    "b1": 1.34,
+    "delta": -1.51
+   },
    "symbol": "SPXL.BA"
   },
   {
@@ -385,7 +462,7 @@
    "change_pct": -3.28,
    "rvol": 1.03,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -411,6 +488,13 @@
     "pct": -3.28,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.27,
+    "b3": 1.86,
+    "b2": 1.61,
+    "b1": 1.62,
+    "delta": -0.65
+   },
    "symbol": "ASML"
   },
   {
@@ -419,7 +503,7 @@
    "change_pct": -8.33,
    "rvol": 1.02,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": "Caída fuerte",
@@ -445,6 +529,13 @@
     "pct": -8.33,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -2.1,
+    "b3": 0.22,
+    "b2": 0.7,
+    "b1": 0.7,
+    "delta": 2.8
+   },
    "symbol": "LAC"
   },
   {
@@ -453,7 +544,7 @@
    "change_pct": -5.66,
    "rvol": 0.95,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -479,6 +570,13 @@
     "pct": -5.66,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.35,
+    "b3": 1.94,
+    "b2": 1.89,
+    "b1": 1.89,
+    "delta": 0.54
+   },
    "symbol": "HOOD"
   },
   {
@@ -487,7 +585,7 @@
    "change_pct": -7.97,
    "rvol": 0.93,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -513,6 +611,13 @@
     "pct": -7.97,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 5.42,
+    "b3": 3.74,
+    "b2": 3.65,
+    "b1": 3.66,
+    "delta": -1.76
+   },
    "symbol": "TQQQ"
   },
   {
@@ -521,7 +626,7 @@
    "change_pct": -3.32,
    "rvol": 0.91,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -547,6 +652,13 @@
     "pct": -3.32,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.86,
+    "b3": 1.87,
+    "b2": 2.04,
+    "b1": 2.05,
+    "delta": -0.81
+   },
    "symbol": "TSLA"
   },
   {
@@ -555,7 +667,7 @@
    "change_pct": -8.72,
    "rvol": 0.9,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -581,6 +693,13 @@
     "pct": -8.72,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -2.22,
+    "b3": 0.16,
+    "b2": 0.49,
+    "b1": 0.51,
+    "delta": 2.73
+   },
    "symbol": "RIOT"
   },
   {
@@ -589,7 +708,7 @@
    "change_pct": -13.03,
    "rvol": 0.9,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -615,6 +734,13 @@
     "pct": -13.03,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.99,
+    "b3": 1.88,
+    "b2": 1.77,
+    "b1": 1.75,
+    "delta": -1.24
+   },
    "symbol": "OKLO"
   },
   {
@@ -623,7 +749,7 @@
    "change_pct": -3.71,
    "rvol": 0.86,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -649,6 +775,13 @@
     "pct": -3.71,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.08,
+    "b3": 1.39,
+    "b2": 1.57,
+    "b1": 1.58,
+    "delta": 0.5
+   },
    "symbol": "URA"
   },
   {
@@ -657,7 +790,7 @@
    "change_pct": -4.13,
    "rvol": 0.85,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -683,6 +816,13 @@
     "pct": -4.13,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 3.15,
+    "b3": 1.46,
+    "b2": 1.52,
+    "b1": 1.5,
+    "delta": -1.65
+   },
    "symbol": "TEAM"
   },
   {
@@ -691,7 +831,7 @@
    "change_pct": -4.59,
    "rvol": 0.84,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -717,6 +857,13 @@
     "pct": -4.59,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 3.07,
+    "b3": 2.82,
+    "b2": 2.85,
+    "b1": 2.85,
+    "delta": -0.22
+   },
    "symbol": "SPXL"
   },
   {
@@ -725,7 +872,7 @@
    "change_pct": -4.39,
    "rvol": 0.82,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -751,6 +898,13 @@
     "pct": -4.39,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 3.29,
+    "b3": 2.12,
+    "b2": 1.77,
+    "b1": 1.77,
+    "delta": -1.52
+   },
    "symbol": "TLN"
   },
   {
@@ -759,7 +913,7 @@
    "change_pct": -8.63,
    "rvol": 0.78,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": "Caída fuerte",
@@ -785,6 +939,13 @@
     "pct": -8.63,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.94,
+    "b3": 0.81,
+    "b2": 1.54,
+    "b1": 1.53,
+    "delta": 2.47
+   },
    "symbol": "LAR"
   },
   {
@@ -793,7 +954,7 @@
    "change_pct": -2.73,
    "rvol": 0.76,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -819,6 +980,13 @@
     "pct": -2.73,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.72,
+    "b3": 1.44,
+    "b2": 1.59,
+    "b1": 1.58,
+    "delta": -0.14
+   },
    "symbol": "IBKR"
   },
   {
@@ -827,7 +995,7 @@
    "change_pct": 2.63,
    "rvol": 0.76,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "positiva",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -853,6 +1021,13 @@
     "pct": 2.63,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.95,
+    "b3": 1.5,
+    "b2": 1.45,
+    "b1": 1.46,
+    "delta": 0.51
+   },
    "symbol": "BBAR"
   },
   {
@@ -861,7 +1036,7 @@
    "change_pct": -4.18,
    "rvol": 0.75,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": "Envolvente alcista",
@@ -887,6 +1062,13 @@
     "pct": -4.18,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.18,
+    "b3": 1.51,
+    "b2": 2.0,
+    "b1": 2.0,
+    "delta": 0.82
+   },
    "symbol": "QCOM"
   },
   {
@@ -895,7 +1077,7 @@
    "change_pct": -12.23,
    "rvol": 0.73,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -921,6 +1103,13 @@
     "pct": -12.23,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 5.86,
+    "b3": 3.44,
+    "b2": 3.16,
+    "b1": 3.21,
+    "delta": -2.65
+   },
    "symbol": "CRWV"
   },
   {
@@ -929,7 +1118,7 @@
    "change_pct": -4.85,
    "rvol": 0.71,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -955,6 +1144,13 @@
     "pct": -4.85,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.51,
+    "b3": 1.08,
+    "b2": 0.98,
+    "b1": 0.99,
+    "delta": -0.52
+   },
    "symbol": "SPCX"
   },
   {
@@ -963,7 +1159,7 @@
    "change_pct": -6.98,
    "rvol": 0.63,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -989,6 +1185,13 @@
     "pct": -6.98,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 4.55,
+    "b3": 3.57,
+    "b2": 3.14,
+    "b1": 3.17,
+    "delta": -1.38
+   },
    "symbol": "RKLB"
   },
   {
@@ -997,7 +1200,7 @@
    "change_pct": -11.32,
    "rvol": 0.58,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -1023,6 +1226,13 @@
     "pct": -11.32,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.02,
+    "b3": 2.44,
+    "b2": 2.05,
+    "b1": 2.1,
+    "delta": 0.08
+   },
    "symbol": "KEEL"
   },
   {
@@ -1031,7 +1241,7 @@
    "change_pct": -0.81,
    "rvol": 0.48,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -1057,6 +1267,13 @@
     "pct": -0.81,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.48,
+    "b3": 0.82,
+    "b2": 0.87,
+    "b1": 0.87,
+    "delta": 0.39
+   },
    "symbol": "DIA"
   },
   {
@@ -1065,7 +1282,7 @@
    "change_pct": -1.03,
    "rvol": 0.41,
    "high_volume": false,
-   "has_signal": true,
+   "categoria": "negativa",
    "has_last_signal": true,
    "sem4": {
     "pattern": null,
@@ -1091,6 +1308,13 @@
     "pct": -1.03,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.36,
+    "b3": 0.07,
+    "b2": 0.27,
+    "b1": 0.27,
+    "delta": -0.09
+   },
    "symbol": "CORN"
   },
   {
@@ -1099,7 +1323,7 @@
    "change_pct": 15.07,
    "rvol": 3.94,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -1125,6 +1349,13 @@
     "pct": 15.07,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.89,
+    "b3": 1.11,
+    "b2": 1.07,
+    "b1": 1.07,
+    "delta": 0.18
+   },
    "symbol": "DOCU"
   },
   {
@@ -1133,7 +1364,7 @@
    "change_pct": -8.5,
    "rvol": 2.89,
    "high_volume": true,
-   "has_signal": true,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -1159,3237 +1390,14 @@
     "pct": -8.5,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.33,
+    "b3": 1.57,
+    "b2": 2.06,
+    "b1": 1.99,
+    "delta": 0.66
+   },
    "symbol": "PATH"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 27.55,
-   "change_pct": -7.15,
-   "rvol": 2.33,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.19,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -15.2,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.54,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -7.15,
-    "date": "2026-12-04"
-   },
-   "symbol": "IBIT"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 33.25,
-   "change_pct": 2.37,
-   "rvol": 1.78,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -1.97,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.72,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.45,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.37,
-    "date": "2026-12-04"
-   },
-   "symbol": "YPF"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 4.32,
-   "change_pct": 19.34,
-   "rvol": 1.6,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.91,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -52.16,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 23.92,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 19.34,
-    "date": "2026-12-04"
-   },
-   "symbol": "JMIA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 34.71,
-   "change_pct": -4.77,
-   "rvol": 1.53,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.54,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -17.99,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.6,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -4.77,
-    "date": "2026-12-04"
-   },
-   "symbol": "ETHA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 5825.0,
-   "change_pct": 2.28,
-   "rvol": 1.46,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -1.78,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -7.97,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.26,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.28,
-    "date": "2026-12-04"
-   },
-   "symbol": "YPFD.BA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 13.38,
-   "change_pct": 1.98,
-   "rvol": 1.39,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -9.63,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -23.61,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 19.48,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.98,
-    "date": "2026-12-04"
-   },
-   "symbol": "CDE"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 293.19,
-   "change_pct": 3.38,
-   "rvol": 1.28,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.48,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.43,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 8.43,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.38,
-    "date": "2026-12-04"
-   },
-   "symbol": "SNOW"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 1121.0,
-   "change_pct": 0.45,
-   "rvol": 1.28,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.08,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -11.89,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.45,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.45,
-    "date": "2026-12-04"
-   },
-   "symbol": "EDN.BA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 5015.0,
-   "change_pct": 3.14,
-   "rvol": 1.23,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.25,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -10.9,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.09,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.14,
-    "date": "2026-12-04"
-   },
-   "symbol": "BBAR.BA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 46.8,
-   "change_pct": -1.45,
-   "rvol": 1.21,
-   "high_volume": true,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.24,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.8,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.32,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.45,
-    "date": "2026-12-04"
-   },
-   "symbol": "BAC"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 65.4,
-   "change_pct": -2.48,
-   "rvol": 1.18,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.67,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -10.2,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.9,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.48,
-    "date": "2026-12-04"
-   },
-   "symbol": "MAGS"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 22.72,
-   "change_pct": -0.22,
-   "rvol": 1.15,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.12,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.07,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.27,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.22,
-    "date": "2026-12-04"
-   },
-   "symbol": "DBB"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 1473.0,
-   "change_pct": 2.29,
-   "rvol": 1.15,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.37,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -13.37,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.36,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.29,
-    "date": "2026-12-04"
-   },
-   "symbol": "CRES.BA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 77.6,
-   "change_pct": -1.54,
-   "rvol": 1.13,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.47,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.26,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.87,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.54,
-    "date": "2026-12-04"
-   },
-   "symbol": "JMOM"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 50.21,
-   "change_pct": -1.45,
-   "rvol": 1.13,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.75,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -11.21,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.38,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.45,
-    "date": "2026-12-04"
-   },
-   "symbol": "VIST"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 27.37,
-   "change_pct": 3.99,
-   "rvol": 1.11,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.05,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.99,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 11.03,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.99,
-    "date": "2026-12-04"
-   },
-   "symbol": "GGAL"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 84.46,
-   "change_pct": -3.75,
-   "rvol": 1.06,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.27,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.32,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.92,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.75,
-    "date": "2026-12-04"
-   },
-   "symbol": "NOW"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 219.78,
-   "change_pct": -0.07,
-   "rvol": 1.02,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.37,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -6.2,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.27,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.07,
-    "date": "2026-12-04"
-   },
-   "symbol": "RSP"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 72.0,
-   "change_pct": -2.41,
-   "rvol": 1.01,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.7,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -11.41,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.84,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.41,
-    "date": "2026-12-04"
-   },
-   "symbol": "IEMG"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 450.0,
-   "change_pct": -3.66,
-   "rvol": 1.0,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.27,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.51,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.72,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.66,
-    "date": "2026-12-04"
-   },
-   "symbol": "MSFT"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 3783.3,
-   "change_pct": 0.33,
-   "rvol": 0.99,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -4.63,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.54,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.53,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.33,
-    "date": "2026-12-04"
-   },
-   "symbol": "GC=F"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 145.65,
-   "change_pct": -5.6,
-   "rvol": 0.99,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 9.99,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -16.71,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 11.03,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.6,
-    "date": "2026-12-04"
-   },
-   "symbol": "KLAC"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 169.9,
-   "change_pct": -2.2,
-   "rvol": 0.99,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.08,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -13.1,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 3.14,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.2,
-    "date": "2026-12-04"
-   },
-   "symbol": "MS"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 731.42,
-   "change_pct": -1.49,
-   "rvol": 0.98,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.57,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -8.44,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.51,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.49,
-    "date": "2026-12-04"
-   },
-   "symbol": "IVV"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 91.19,
-   "change_pct": -0.04,
-   "rvol": 0.97,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.31,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.34,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.21,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.04,
-    "date": "2026-12-04"
-   },
-   "symbol": "XME"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 137.6,
-   "change_pct": -6.59,
-   "rvol": 0.96,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 9.35,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -17.35,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 8.65,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.59,
-    "date": "2026-12-04"
-   },
-   "symbol": "SOXX"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 109.46,
-   "change_pct": 0.37,
-   "rvol": 0.96,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.91,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -5.23,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.06,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.37,
-    "date": "2026-12-04"
-   },
-   "symbol": "CSCO"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 1948.0,
-   "change_pct": 4.34,
-   "rvol": 0.95,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.93,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -22.5,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.07,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.34,
-    "date": "2026-12-04"
-   },
-   "symbol": "METR.BA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 148.08,
-   "change_pct": -4.58,
-   "rvol": 0.95,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.21,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -13.67,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.22,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -4.58,
-    "date": "2026-12-04"
-   },
-   "symbol": "EWY"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 82.86,
-   "change_pct": 2.21,
-   "rvol": 0.95,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.8,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -16.22,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 15.76,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.21,
-    "date": "2026-12-04"
-   },
-   "symbol": "GDX"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 46603.49,
-   "change_pct": 8.33,
-   "rvol": 0.93,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.44,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.34,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.97,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 8.33,
-    "date": "2026-12-06"
-   },
-   "symbol": "BTC-USD"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 727.08,
-   "change_pct": -4.47,
-   "rvol": 0.93,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 12.8,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -23.62,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 8.82,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -4.47,
-    "date": "2026-12-04"
-   },
-   "symbol": "MU"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 41.72,
-   "change_pct": 0.46,
-   "rvol": 0.93,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -5.85,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -16.22,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 6.57,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.46,
-    "date": "2026-12-04"
-   },
-   "symbol": "SLV"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 7297.07,
-   "change_pct": -1.47,
-   "rvol": 0.92,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.51,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -8.61,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.6,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.47,
-    "date": "2026-12-04"
-   },
-   "symbol": "^GSPC"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 317.85,
-   "change_pct": -0.95,
-   "rvol": 0.91,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.5,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -10.3,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.0,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.95,
-    "date": "2026-12-04"
-   },
-   "symbol": "JPM"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 64.56,
-   "change_pct": -1.19,
-   "rvol": 0.91,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.6,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -8.93,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.98,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.19,
-    "date": "2026-12-04"
-   },
-   "symbol": "UBER"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 138.81,
-   "change_pct": -7.81,
-   "rvol": 0.9,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -12.75,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -22.92,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 19.88,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -7.81,
-    "date": "2026-12-04"
-   },
-   "symbol": "NVDA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 625.7,
-   "change_pct": -0.29,
-   "rvol": 0.87,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.17,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.6,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 12.15,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.29,
-    "date": "2026-12-04"
-   },
-   "symbol": "META"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 317.18,
-   "change_pct": -7.82,
-   "rvol": 0.87,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 18.16,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -12.28,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 2.61,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -7.82,
-    "date": "2026-12-04"
-   },
-   "symbol": "AVGO"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 151.91,
-   "change_pct": -5.91,
-   "rvol": 0.87,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 11.02,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -22.0,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 14.93,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.91,
-    "date": "2026-12-04"
-   },
-   "symbol": "MRVL"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 56.45,
-   "change_pct": -0.27,
-   "rvol": 0.87,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.66,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -7.0,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.75,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.27,
-    "date": "2026-12-04"
-   },
-   "symbol": "XLF"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 206.26,
-   "change_pct": 0.37,
-   "rvol": 0.86,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.77,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -4.24,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.37,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.37,
-    "date": "2026-12-04"
-   },
-   "symbol": "RTX"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 59.13,
-   "change_pct": -2.35,
-   "rvol": 0.85,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.68,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -11.62,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.91,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.35,
-    "date": "2026-12-04"
-   },
-   "symbol": "EEM"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 58.51,
-   "change_pct": -7.22,
-   "rvol": 0.85,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 6.01,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.05,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 11.93,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -7.22,
-    "date": "2026-12-04"
-   },
-   "symbol": "INTC"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 100.92,
-   "change_pct": -1.3,
-   "rvol": 0.85,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.34,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.42,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 6.4,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.3,
-    "date": "2026-12-04"
-   },
-   "symbol": "IGV"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 26.31,
-   "change_pct": 0.08,
-   "rvol": 0.85,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Envolvente alcista",
-    "dir": "up",
-    "pct": 2.57,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.54,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.72,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.08,
-    "date": "2026-12-04"
-   },
-   "symbol": "SOYB"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 14.48,
-   "change_pct": -11.17,
-   "rvol": 0.84,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -16.04,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -34.95,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 15.14,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -11.17,
-    "date": "2026-12-04"
-   },
-   "symbol": "IREN"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 440.79,
-   "change_pct": -6.05,
-   "rvol": 0.82,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.91,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -17.81,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.0,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.05,
-    "date": "2026-12-04"
-   },
-   "symbol": "SMH"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 44.41,
-   "change_pct": -0.54,
-   "rvol": 0.82,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.11,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -3.07,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.44,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.54,
-    "date": "2026-12-04"
-   },
-   "symbol": "XLU"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 83.15,
-   "change_pct": -1.43,
-   "rvol": 0.8,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -2.5,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.17,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.07,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.43,
-    "date": "2026-12-04"
-   },
-   "symbol": "CL=F"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 586.44,
-   "change_pct": -1.62,
-   "rvol": 0.8,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.44,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.95,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.05,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.62,
-    "date": "2026-12-04"
-   },
-   "symbol": "CAT"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 101.65,
-   "change_pct": -11.49,
-   "rvol": 0.8,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -10.51,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -29.83,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.02,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -11.49,
-    "date": "2026-12-04"
-   },
-   "symbol": "NBIS"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 8.07,
-   "change_pct": -2.06,
-   "rvol": 0.8,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -8.5,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -13.77,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 14.85,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.06,
-    "date": "2026-12-04"
-   },
-   "symbol": "XPEV"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 254.52,
-   "change_pct": -1.65,
-   "rvol": 0.79,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.84,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.44,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.96,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.65,
-    "date": "2026-12-04"
-   },
-   "symbol": "AMZN"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 138.17,
-   "change_pct": -0.96,
-   "rvol": 0.79,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.9,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -3.37,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.89,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.96,
-    "date": "2026-12-04"
-   },
-   "symbol": "PEP"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 141.67,
-   "change_pct": 0.53,
-   "rvol": 0.79,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.22,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -15.89,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 14.6,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.53,
-    "date": "2026-12-04"
-   },
-   "symbol": "SHOP"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 785.17,
-   "change_pct": -6.68,
-   "rvol": 0.79,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.75,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.92,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.14,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.68,
-    "date": "2026-12-04"
-   },
-   "symbol": "GEV"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 152.71,
-   "change_pct": 0.26,
-   "rvol": 0.79,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.91,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -18.32,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 9.68,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.26,
-    "date": "2026-12-04"
-   },
-   "symbol": "SCCO"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 281.75,
-   "change_pct": -2.08,
-   "rvol": 0.78,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.03,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.75,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.2,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.08,
-    "date": "2026-12-04"
-   },
-   "symbol": "GOOG"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 132.32,
-   "change_pct": -5.77,
-   "rvol": 0.78,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.49,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -21.41,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 15.38,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.77,
-    "date": "2026-12-04"
-   },
-   "symbol": "SKHY"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 109.37,
-   "change_pct": -0.03,
-   "rvol": 0.78,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.98,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -3.11,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.5,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.03,
-    "date": "2026-12-04"
-   },
-   "symbol": "SBUX"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 345.87,
-   "change_pct": -0.28,
-   "rvol": 0.77,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.06,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -3.85,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.66,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.28,
-    "date": "2026-12-04"
-   },
-   "symbol": "AAPL"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 451.14,
-   "change_pct": -8.01,
-   "rvol": 0.77,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 18.93,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -20.54,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.04,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -8.01,
-    "date": "2026-12-04"
-   },
-   "symbol": "AMD"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 362.16,
-   "change_pct": -0.22,
-   "rvol": 0.77,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.38,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -16.59,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.4,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.22,
-    "date": "2026-12-04"
-   },
-   "symbol": "UNH"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 11.99,
-   "change_pct": -1.4,
-   "rvol": 0.76,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 9.89,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.75,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 14.55,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.4,
-    "date": "2026-12-04"
-   },
-   "symbol": "NU"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 91.63,
-   "change_pct": -1.41,
-   "rvol": 0.76,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -2.52,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.41,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.1,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.41,
-    "date": "2026-12-04"
-   },
-   "symbol": "BZ=F"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 116.59,
-   "change_pct": -0.88,
-   "rvol": 0.76,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.17,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -10.8,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.49,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.88,
-    "date": "2026-12-04"
-   },
-   "symbol": "C"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 358.41,
-   "change_pct": -4.69,
-   "rvol": 0.74,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 6.2,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -20.07,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.87,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -4.69,
-    "date": "2026-12-04"
-   },
-   "symbol": "TSM"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 190.62,
-   "change_pct": 1.37,
-   "rvol": 0.73,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.55,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.47,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.02,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.37,
-    "date": "2026-12-04"
-   },
-   "symbol": "PM"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 37.78,
-   "change_pct": 1.23,
-   "rvol": 0.73,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Envolvente alcista",
-    "dir": "up",
-    "pct": 3.67,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.91,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 11.14,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.23,
-    "date": "2026-12-04"
-   },
-   "symbol": "COME.BA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 7.86,
-   "change_pct": -1.5,
-   "rvol": 0.72,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.0,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -8.4,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 13.13,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.5,
-    "date": "2026-12-04"
-   },
-   "symbol": "PAGS"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 270.11,
-   "change_pct": 0.7,
-   "rvol": 0.72,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.45,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -2.95,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.68,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.7,
-    "date": "2026-12-04"
-   },
-   "symbol": "CAH"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 430.97,
-   "change_pct": 0.15,
-   "rvol": 0.68,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.74,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -5.61,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 6.89,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.15,
-    "date": "2026-12-04"
-   },
-   "symbol": "V"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 17.01,
-   "change_pct": 0.92,
-   "rvol": 0.68,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -10.64,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -19.94,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 12.26,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.92,
-    "date": "2026-12-04"
-   },
-   "symbol": "UPST"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 13.73,
-   "change_pct": 0.44,
-   "rvol": 0.67,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -1.35,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -8.78,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.0,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.44,
-    "date": "2026-12-04"
-   },
-   "symbol": "VOD"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 27.94,
-   "change_pct": -8.06,
-   "rvol": 0.66,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.84,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -28.62,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 15.38,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -8.06,
-    "date": "2026-12-04"
-   },
-   "symbol": "ASTS"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 177.92,
-   "change_pct": -2.12,
-   "rvol": 0.65,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.74,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.58,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 19.99,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.12,
-    "date": "2026-12-04"
-   },
-   "symbol": "PLTR"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 355.17,
-   "change_pct": -5.59,
-   "rvol": 0.64,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.87,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -19.3,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 14.01,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.59,
-    "date": "2026-12-04"
-   },
-   "symbol": "DELL"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 59.13,
-   "change_pct": -7.97,
-   "rvol": 0.64,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 9.34,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -20.18,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 14.17,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -7.97,
-    "date": "2026-12-04"
-   },
-   "symbol": "HUT"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 10.16,
-   "change_pct": 0.49,
-   "rvol": 0.64,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -23.13,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -22.86,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 8.17,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.49,
-    "date": "2026-12-04"
-   },
-   "symbol": "MUX"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 7.25,
-   "change_pct": -1.23,
-   "rvol": 0.63,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.46,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.72,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 13.29,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.23,
-    "date": "2026-12-04"
-   },
-   "symbol": "STNE"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 63.53,
-   "change_pct": -1.34,
-   "rvol": 0.63,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.84,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -18.63,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 8.89,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.34,
-    "date": "2026-12-04"
-   },
-   "symbol": "COPX"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 1479.54,
-   "change_pct": -1.13,
-   "rvol": 0.62,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.23,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -9.15,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 13.13,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.13,
-    "date": "2026-12-04"
-   },
-   "symbol": "MELI"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 159.82,
-   "change_pct": -1.46,
-   "rvol": 0.61,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.71,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -8.52,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.69,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.46,
-    "date": "2026-12-04"
-   },
-   "symbol": "ESGU"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 188.73,
-   "change_pct": -1.85,
-   "rvol": 0.59,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.55,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -18.52,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.85,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.85,
-    "date": "2026-12-04"
-   },
-   "symbol": "TWLO"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 129.05,
-   "change_pct": -3.49,
-   "rvol": 0.59,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 6.58,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -13.35,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 6.42,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.49,
-    "date": "2026-12-04"
-   },
-   "symbol": "VST"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 36.93,
-   "change_pct": 1.51,
-   "rvol": 0.57,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -8.71,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -11.72,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 15.3,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 1.51,
-    "date": "2026-12-04"
-   },
-   "symbol": "GFI"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 112.93,
-   "change_pct": -5.6,
-   "rvol": 0.57,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.49,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -17.27,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 11.34,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.6,
-    "date": "2026-12-04"
-   },
-   "symbol": "GLW"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 85.38,
-   "change_pct": -2.15,
-   "rvol": 0.56,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -13.77,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.09,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 10.61,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -2.15,
-    "date": "2026-12-04"
-   },
-   "symbol": "BABA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 31.15,
-   "change_pct": -0.67,
-   "rvol": 0.55,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.75,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -11.42,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 16.05,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.67,
-    "date": "2026-12-04"
-   },
-   "symbol": "EWZ"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 15.17,
-   "change_pct": -1.62,
-   "rvol": 0.55,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.89,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.46,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": 6.58,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.62,
-    "date": "2026-12-04"
-   },
-   "symbol": "ICLN"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 12.77,
-   "change_pct": 0.08,
-   "rvol": 0.46,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.21,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -18.15,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.74,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.08,
-    "date": "2026-12-04"
-   },
-   "symbol": "EDN"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 306.53,
-   "change_pct": 0.57,
-   "rvol": 0.37,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.71,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -14.32,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 11.2,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.57,
-    "date": "2026-12-04"
-   },
-   "symbol": "NTRA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 30.5,
-   "change_pct": -0.46,
-   "rvol": 0.34,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.56,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -10.33,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 9.18,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": -0.46,
-    "date": "2026-12-04"
-   },
-   "symbol": "ILF"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 5.68,
-   "change_pct": 0.46,
-   "rvol": null,
-   "high_volume": false,
-   "has_signal": true,
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.49,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": 5.19,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -4.77,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.46,
-    "date": "2026-12-06"
-   },
-   "symbol": "USDBRL=X"
   },
   {
    "date": "2026-12-04",
@@ -4397,7 +1405,7 @@
    "change_pct": 2.1,
    "rvol": 2.7,
    "high_volume": true,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4423,7 +1431,96 @@
     "pct": 2.1,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.98,
+    "b3": -1.29,
+    "b2": -0.9,
+    "b1": -0.92,
+    "delta": 1.06
+   },
    "symbol": "PSQ.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 27.55,
+   "change_pct": -7.15,
+   "rvol": 2.33,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.19,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -15.2,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.54,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -7.15,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.58,
+    "b3": 1.12,
+    "b2": 0.98,
+    "b1": 0.93,
+    "delta": 1.51
+   },
+   "symbol": "IBIT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 33.25,
+   "change_pct": 2.37,
+   "rvol": 1.78,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -1.97,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.72,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.45,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.37,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.3,
+    "b3": 1.43,
+    "b2": 1.05,
+    "b1": 1.11,
+    "delta": -0.19
+   },
+   "symbol": "YPF"
   },
   {
    "date": "2026-12-04",
@@ -4431,7 +1528,7 @@
    "change_pct": -1.03,
    "rvol": 1.61,
    "high_volume": true,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4457,7 +1554,342 @@
     "pct": -1.03,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.32,
+    "b3": 0.52,
+    "b2": 0.34,
+    "b1": 0.36,
+    "delta": 0.04
+   },
    "symbol": "GSG"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 4.32,
+   "change_pct": 19.34,
+   "rvol": 1.6,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.91,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -52.16,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 23.92,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 19.34,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.83,
+    "b3": 4.23,
+    "b2": 4.34,
+    "b1": 4.48,
+    "delta": 5.31
+   },
+   "symbol": "JMIA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 34.71,
+   "change_pct": -4.77,
+   "rvol": 1.53,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.54,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -17.99,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.6,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -4.77,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -1.5,
+    "b3": 1.05,
+    "b2": 1.09,
+    "b1": 1.1,
+    "delta": 2.6
+   },
+   "symbol": "ETHA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 5825.0,
+   "change_pct": 2.28,
+   "rvol": 1.46,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -1.78,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -7.97,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.26,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.28,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.24,
+    "b3": 0.84,
+    "b2": 0.69,
+    "b1": 0.72,
+    "delta": -0.52
+   },
+   "symbol": "YPFD.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 13.38,
+   "change_pct": 1.98,
+   "rvol": 1.39,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -9.63,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -23.61,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 19.48,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.98,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -2.42,
+    "b3": 1.18,
+    "b2": 1.98,
+    "b1": 2.0,
+    "delta": 4.42
+   },
+   "symbol": "CDE"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 293.19,
+   "change_pct": 3.38,
+   "rvol": 1.28,
+   "high_volume": true,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.48,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.43,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 8.43,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.38,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.92,
+    "b3": 2.02,
+    "b2": 1.87,
+    "b1": 1.89,
+    "delta": -2.03
+   },
+   "symbol": "SNOW"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1121.0,
+   "change_pct": 0.45,
+   "rvol": 1.28,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.08,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -11.89,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.45,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.45,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.09,
+    "b3": 0.93,
+    "b2": 1.09,
+    "b1": 1.13,
+    "delta": 0.04
+   },
+   "symbol": "EDN.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 5015.0,
+   "change_pct": 3.14,
+   "rvol": 1.23,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.25,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -10.9,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.09,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.14,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.7,
+    "b3": 0.89,
+    "b2": 0.85,
+    "b1": 0.86,
+    "delta": 0.16
+   },
+   "symbol": "BBAR.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 46.8,
+   "change_pct": -1.45,
+   "rvol": 1.21,
+   "high_volume": true,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.24,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.8,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.32,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.45,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.08,
+    "b3": 0.79,
+    "b2": 0.85,
+    "b1": 0.85,
+    "delta": -0.23
+   },
+   "symbol": "BAC"
   },
   {
    "date": "2026-12-04",
@@ -4465,7 +1897,7 @@
    "change_pct": 1.55,
    "rvol": 1.21,
    "high_volume": true,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4491,7 +1923,55 @@
     "pct": 1.55,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.05,
+    "b3": -1.06,
+    "b2": -1.03,
+    "b1": -1.03,
+    "delta": 0.02
+   },
    "symbol": "SH"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 65.4,
+   "change_pct": -2.48,
+   "rvol": 1.18,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.67,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -10.2,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.9,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.48,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.09,
+    "b3": 1.16,
+    "b2": 1.22,
+    "b1": 1.22,
+    "delta": 0.13
+   },
+   "symbol": "MAGS"
   },
   {
    "date": "2026-12-04",
@@ -4499,7 +1979,7 @@
    "change_pct": 4.62,
    "rvol": 1.15,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4525,7 +2005,178 @@
     "pct": 4.62,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.22,
+    "b3": 0.54,
+    "b2": 1.33,
+    "b1": 1.34,
+    "delta": 2.56
+   },
    "symbol": "RBLX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 22.72,
+   "change_pct": -0.22,
+   "rvol": 1.15,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.12,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.07,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.27,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.22,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.15,
+    "b3": 0.62,
+    "b2": 0.49,
+    "b1": 0.49,
+    "delta": 0.34
+   },
+   "symbol": "DBB"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1473.0,
+   "change_pct": 2.29,
+   "rvol": 1.15,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.37,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -13.37,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.36,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.29,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.03,
+    "b3": 1.65,
+    "b2": 1.54,
+    "b1": 1.55,
+    "delta": -0.48
+   },
+   "symbol": "CRES.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 77.6,
+   "change_pct": -1.54,
+   "rvol": 1.13,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.47,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.26,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.87,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.54,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.83,
+    "b3": 1.25,
+    "b2": 1.19,
+    "b1": 1.2,
+    "delta": -0.63
+   },
+   "symbol": "JMOM"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 50.21,
+   "change_pct": -1.45,
+   "rvol": 1.13,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.75,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -11.21,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.38,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.45,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.96,
+    "b3": 1.07,
+    "b2": 1.04,
+    "b1": 1.06,
+    "delta": 0.1
+   },
+   "symbol": "VIST"
   },
   {
    "date": "2026-12-04",
@@ -4533,7 +2184,7 @@
    "change_pct": 4.12,
    "rvol": 1.11,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4559,7 +2210,55 @@
     "pct": 4.12,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.49,
+    "b3": 0.9,
+    "b2": 1.2,
+    "b1": 1.21,
+    "delta": -0.28
+   },
    "symbol": "GGAL.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 27.37,
+   "change_pct": 3.99,
+   "rvol": 1.11,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.05,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.99,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 11.03,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.99,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.49,
+    "b3": 1.41,
+    "b2": 1.66,
+    "b1": 1.68,
+    "delta": 0.19
+   },
+   "symbol": "GGAL"
   },
   {
    "date": "2026-12-04",
@@ -4567,7 +2266,7 @@
    "change_pct": 19.49,
    "rvol": 1.08,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4593,7 +2292,55 @@
     "pct": 19.49,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -11.73,
+    "b3": -8.45,
+    "b2": -7.89,
+    "b1": -7.98,
+    "delta": 3.75
+   },
    "symbol": "SOXS"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 84.46,
+   "change_pct": -3.75,
+   "rvol": 1.06,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.27,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.32,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.92,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.75,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.68,
+    "b3": 1.38,
+    "b2": 1.4,
+    "b1": 1.37,
+    "delta": -0.31
+   },
+   "symbol": "NOW"
   },
   {
    "date": "2026-12-04",
@@ -4601,7 +2348,7 @@
    "change_pct": 1.02,
    "rvol": 1.03,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4627,6 +2374,13 @@
     "pct": 1.02,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 3.91,
+    "b3": 0.28,
+    "b2": 0.57,
+    "b1": 0.64,
+    "delta": -3.27
+   },
    "symbol": "PANW"
   },
   {
@@ -4635,7 +2389,7 @@
    "change_pct": 0.92,
    "rvol": 1.03,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4661,15 +2415,186 @@
     "pct": 0.92,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.24,
+    "b3": 0.25,
+    "b2": 0.17,
+    "b1": 0.16,
+    "delta": 0.4
+   },
    "symbol": "KO"
   },
   {
-   "date": "2026-12-06",
-   "close": 1444.07,
-   "change_pct": 8.75,
+   "date": "2026-12-04",
+   "close": 219.78,
+   "change_pct": -0.07,
+   "rvol": 1.02,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.37,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -6.2,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.27,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.07,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.44,
+    "b3": 0.67,
+    "b2": 0.74,
+    "b1": 0.74,
+    "delta": 0.3
+   },
+   "symbol": "RSP"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 72.0,
+   "change_pct": -2.41,
    "rvol": 1.01,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.7,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -11.41,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.84,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.41,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.28,
+    "b3": 1.25,
+    "b2": 1.31,
+    "b1": 1.32,
+    "delta": 0.04
+   },
+   "symbol": "IEMG"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 450.0,
+   "change_pct": -3.66,
+   "rvol": 1.0,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.27,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.51,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.72,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.66,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.42,
+    "b3": 0.75,
+    "b2": 0.63,
+    "b1": 0.61,
+    "delta": 0.19
+   },
+   "symbol": "MSFT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 3783.3,
+   "change_pct": 0.33,
+   "rvol": 0.99,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -4.63,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.54,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.53,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.33,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -1.01,
+    "b3": 0.5,
+    "b2": 0.61,
+    "b1": 0.63,
+    "delta": 1.64
+   },
+   "symbol": "GC=F"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 1444.12,
+   "change_pct": 8.75,
+   "rvol": 0.99,
+   "high_volume": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4695,7 +2620,424 @@
     "pct": 8.75,
     "date": "2026-12-06"
    },
+   "beta": {
+    "b4": -0.59,
+    "b3": 0.2,
+    "b2": 0.05,
+    "b1": 0.03,
+    "delta": 0.62
+   },
    "symbol": "ETH-USD"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 145.65,
+   "change_pct": -5.6,
+   "rvol": 0.99,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 9.99,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -16.71,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 11.03,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.6,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 4.02,
+    "b3": 2.44,
+    "b2": 2.29,
+    "b1": 2.31,
+    "delta": -1.71
+   },
+   "symbol": "KLAC"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 169.9,
+   "change_pct": -2.2,
+   "rvol": 0.99,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.08,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -13.1,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 3.14,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.2,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.07,
+    "b3": 1.34,
+    "b2": 1.16,
+    "b1": 1.17,
+    "delta": 0.1
+   },
+   "symbol": "MS"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 731.42,
+   "change_pct": -1.49,
+   "rvol": 0.98,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.57,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -8.44,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.51,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.49,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.01,
+    "b3": 0.99,
+    "b2": 0.99,
+    "b1": 0.99,
+    "delta": -0.02
+   },
+   "symbol": "IVV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 91.19,
+   "change_pct": -0.04,
+   "rvol": 0.97,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.31,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.34,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.21,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.04,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.2,
+    "b3": 1.38,
+    "b2": 1.59,
+    "b1": 1.59,
+    "delta": 0.39
+   },
+   "symbol": "XME"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 137.6,
+   "change_pct": -6.59,
+   "rvol": 0.96,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 9.35,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -17.35,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 8.65,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.59,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.87,
+    "b3": 2.44,
+    "b2": 2.2,
+    "b1": 2.22,
+    "delta": -1.65
+   },
+   "symbol": "SOXX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 109.46,
+   "change_pct": 0.37,
+   "rvol": 0.96,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.91,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -5.23,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.06,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.37,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.31,
+    "b3": 0.94,
+    "b2": 1.06,
+    "b1": 1.11,
+    "delta": -1.2
+   },
+   "symbol": "CSCO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1948.0,
+   "change_pct": 4.34,
+   "rvol": 0.95,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.93,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -22.5,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.07,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.34,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.09,
+    "b3": 2.54,
+    "b2": 1.97,
+    "b1": 1.98,
+    "delta": -0.11
+   },
+   "symbol": "METR.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 148.08,
+   "change_pct": -4.58,
+   "rvol": 0.95,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.21,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -13.67,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.22,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -4.58,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.83,
+    "b3": 1.74,
+    "b2": 1.8,
+    "b1": 1.84,
+    "delta": -0.99
+   },
+   "symbol": "EWY"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 82.86,
+   "change_pct": 2.21,
+   "rvol": 0.95,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.8,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -16.22,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 15.76,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.21,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -2.15,
+    "b3": 0.78,
+    "b2": 1.43,
+    "b1": 1.44,
+    "delta": 3.59
+   },
+   "symbol": "GDX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 727.08,
+   "change_pct": -4.47,
+   "rvol": 0.93,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 12.8,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -23.62,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 8.82,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -4.47,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 5.72,
+    "b3": 3.45,
+    "b2": 2.91,
+    "b1": 2.95,
+    "delta": -2.77
+   },
+   "symbol": "MU"
   },
   {
    "date": "2026-12-04",
@@ -4703,7 +3045,7 @@
    "change_pct": 0.42,
    "rvol": 0.93,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4729,7 +3071,260 @@
     "pct": 0.42,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.16,
+    "b3": 0.14,
+    "b2": 0.12,
+    "b1": 0.12,
+    "delta": 0.28
+   },
    "symbol": "PG"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 41.72,
+   "change_pct": 0.46,
+   "rvol": 0.93,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -5.85,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -16.22,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 6.57,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.46,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.71,
+    "b3": 1.05,
+    "b2": 1.21,
+    "b1": 1.24,
+    "delta": 1.95
+   },
+   "symbol": "SLV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 7297.07,
+   "change_pct": -1.47,
+   "rvol": 0.92,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.51,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -8.61,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.6,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.47,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.0,
+    "b3": 1.0,
+    "b2": 1.0,
+    "b1": 1.0,
+    "delta": 0.0
+   },
+   "symbol": "^GSPC"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 46696.16,
+   "change_pct": 8.55,
+   "rvol": 0.92,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.44,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.34,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.97,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 8.55,
+    "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": -0.48,
+    "b3": 0.31,
+    "b2": 0.19,
+    "b1": 0.13,
+    "delta": 0.61
+   },
+   "symbol": "BTC-USD"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 317.85,
+   "change_pct": -0.95,
+   "rvol": 0.91,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.5,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -10.3,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.0,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.95,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.34,
+    "b3": 0.97,
+    "b2": 0.91,
+    "b1": 0.91,
+    "delta": 0.57
+   },
+   "symbol": "JPM"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 64.56,
+   "change_pct": -1.19,
+   "rvol": 0.91,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.6,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -8.93,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.98,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.19,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.22,
+    "b3": 0.75,
+    "b2": 0.85,
+    "b1": 0.83,
+    "delta": 0.61
+   },
+   "symbol": "UBER"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 138.81,
+   "change_pct": -7.81,
+   "rvol": 0.9,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -12.75,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -22.92,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 19.88,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -7.81,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.34,
+    "b3": 1.89,
+    "b2": 2.43,
+    "b1": 2.41,
+    "delta": 2.07
+   },
+   "symbol": "NVDA"
   },
   {
    "date": "2026-12-04",
@@ -4737,7 +3332,7 @@
    "change_pct": 0.95,
    "rvol": 0.89,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4763,7 +3358,424 @@
     "pct": 0.95,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.32,
+    "b3": -0.24,
+    "b2": -0.03,
+    "b1": -0.06,
+    "delta": -0.38
+   },
    "symbol": "TJX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 625.7,
+   "change_pct": -0.29,
+   "rvol": 0.87,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.17,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.6,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 12.15,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.29,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.88,
+    "b3": 1.67,
+    "b2": 1.71,
+    "b1": 1.73,
+    "delta": -0.15
+   },
+   "symbol": "META"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 317.18,
+   "change_pct": -7.82,
+   "rvol": 0.87,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 18.16,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -12.28,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 2.61,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -7.82,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 4.15,
+    "b3": 2.1,
+    "b2": 1.65,
+    "b1": 1.66,
+    "delta": -2.49
+   },
+   "symbol": "AVGO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 151.91,
+   "change_pct": -5.91,
+   "rvol": 0.87,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 11.02,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -22.0,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 14.93,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.91,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 6.59,
+    "b3": 3.46,
+    "b2": 3.27,
+    "b1": 3.33,
+    "delta": -3.26
+   },
+   "symbol": "MRVL"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 56.45,
+   "change_pct": -0.27,
+   "rvol": 0.87,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.66,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -7.0,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.75,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.27,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.14,
+    "b3": 0.67,
+    "b2": 0.71,
+    "b1": 0.7,
+    "delta": 0.56
+   },
+   "symbol": "XLF"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 206.26,
+   "change_pct": 0.37,
+   "rvol": 0.86,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.77,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -4.24,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.37,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.37,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.7,
+    "b3": 0.5,
+    "b2": 0.61,
+    "b1": 0.62,
+    "delta": -0.08
+   },
+   "symbol": "RTX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 59.13,
+   "change_pct": -2.35,
+   "rvol": 0.85,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.68,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -11.62,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.91,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.35,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.3,
+    "b3": 1.28,
+    "b2": 1.34,
+    "b1": 1.34,
+    "delta": 0.04
+   },
+   "symbol": "EEM"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 58.51,
+   "change_pct": -7.22,
+   "rvol": 0.85,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 6.01,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.05,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 11.93,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -7.22,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 4.19,
+    "b3": 2.02,
+    "b2": 2.11,
+    "b1": 2.17,
+    "delta": -2.02
+   },
+   "symbol": "INTC"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 100.92,
+   "change_pct": -1.3,
+   "rvol": 0.85,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.34,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.42,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 6.4,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.3,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.1,
+    "b3": 1.26,
+    "b2": 1.26,
+    "b1": 1.26,
+    "delta": -0.84
+   },
+   "symbol": "IGV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 26.31,
+   "change_pct": 0.08,
+   "rvol": 0.85,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Envolvente alcista",
+    "dir": "up",
+    "pct": 2.57,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.54,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.72,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.08,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.18,
+    "b3": 0.36,
+    "b2": 0.45,
+    "b1": 0.44,
+    "delta": -0.74
+   },
+   "symbol": "SOYB"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 14.48,
+   "change_pct": -11.17,
+   "rvol": 0.84,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -16.04,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -34.95,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 15.14,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -11.17,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.05,
+    "b3": 2.76,
+    "b2": 2.87,
+    "b1": 2.93,
+    "delta": 2.88
+   },
+   "symbol": "IREN"
   },
   {
    "date": "2026-12-04",
@@ -4771,7 +3783,7 @@
    "change_pct": -1.07,
    "rvol": 0.84,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4797,6 +3809,13 @@
     "pct": -1.07,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.73,
+    "b3": 0.07,
+    "b2": 0.18,
+    "b1": 0.18,
+    "delta": -0.55
+   },
    "symbol": "WEAT"
   },
   {
@@ -4805,7 +3824,7 @@
    "change_pct": -0.1,
    "rvol": 0.83,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4831,7 +3850,178 @@
     "pct": -0.1,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 2.56,
+    "b3": 1.38,
+    "b2": 1.64,
+    "b1": 1.64,
+    "delta": -0.92
+   },
    "symbol": "CEPU"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 440.79,
+   "change_pct": -6.05,
+   "rvol": 0.82,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.91,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -17.81,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.0,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.05,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.96,
+    "b3": 2.24,
+    "b2": 2.13,
+    "b1": 2.14,
+    "delta": -0.82
+   },
+   "symbol": "SMH"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 44.41,
+   "change_pct": -0.54,
+   "rvol": 0.82,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.11,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -3.07,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.44,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.54,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.16,
+    "b3": 0.34,
+    "b2": 0.35,
+    "b1": 0.35,
+    "delta": 0.19
+   },
+   "symbol": "XLU"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 83.15,
+   "change_pct": -1.43,
+   "rvol": 0.8,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -2.5,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.17,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.07,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.43,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.47,
+    "b3": 0.45,
+    "b2": 0.21,
+    "b1": 0.25,
+    "delta": 0.72
+   },
+   "symbol": "CL=F"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 586.44,
+   "change_pct": -1.62,
+   "rvol": 0.8,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.44,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.95,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.05,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.62,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.85,
+    "b3": 1.84,
+    "b2": 1.9,
+    "b1": 1.93,
+    "delta": -0.92
+   },
+   "symbol": "CAT"
   },
   {
    "date": "2026-12-04",
@@ -4839,7 +4029,7 @@
    "change_pct": 0.57,
    "rvol": 0.8,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4865,7 +4055,424 @@
     "pct": 0.57,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.08,
+    "b3": 0.19,
+    "b2": 0.23,
+    "b1": 0.2,
+    "delta": 0.28
+   },
    "symbol": "WMT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 101.65,
+   "change_pct": -11.49,
+   "rvol": 0.8,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -10.51,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -29.83,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.02,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -11.49,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.73,
+    "b3": 2.92,
+    "b2": 2.77,
+    "b1": 2.85,
+    "delta": 0.12
+   },
+   "symbol": "NBIS"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 8.07,
+   "change_pct": -2.06,
+   "rvol": 0.8,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -8.5,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -13.77,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 14.85,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.06,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -1.9,
+    "b3": 0.64,
+    "b2": 1.3,
+    "b1": 1.25,
+    "delta": 3.15
+   },
+   "symbol": "XPEV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 254.52,
+   "change_pct": -1.65,
+   "rvol": 0.79,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.84,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.44,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.96,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.65,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.12,
+    "b3": 0.68,
+    "b2": 0.65,
+    "b1": 0.65,
+    "delta": 0.53
+   },
+   "symbol": "AMZN"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 138.17,
+   "change_pct": -0.96,
+   "rvol": 0.79,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.9,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -3.37,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.89,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.96,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.53,
+    "b3": 0.21,
+    "b2": 0.3,
+    "b1": 0.28,
+    "delta": 0.81
+   },
+   "symbol": "PEP"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 141.67,
+   "change_pct": 0.53,
+   "rvol": 0.79,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.22,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -15.89,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 14.6,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.53,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.48,
+    "b3": 2.01,
+    "b2": 2.18,
+    "b1": 2.14,
+    "delta": -0.34
+   },
+   "symbol": "SHOP"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 785.17,
+   "change_pct": -6.68,
+   "rvol": 0.79,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.75,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.92,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.14,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.68,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.45,
+    "b3": 1.7,
+    "b2": 1.5,
+    "b1": 1.54,
+    "delta": -0.91
+   },
+   "symbol": "GEV"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 152.71,
+   "change_pct": 0.26,
+   "rvol": 0.79,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.91,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -18.32,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 9.68,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.26,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.23,
+    "b3": 1.77,
+    "b2": 1.86,
+    "b1": 1.88,
+    "delta": 0.65
+   },
+   "symbol": "SCCO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 281.75,
+   "change_pct": -2.08,
+   "rvol": 0.78,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.03,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.75,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.2,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.08,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.82,
+    "b3": 0.94,
+    "b2": 0.91,
+    "b1": 0.93,
+    "delta": 0.11
+   },
+   "symbol": "GOOG"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 132.32,
+   "change_pct": -5.77,
+   "rvol": 0.78,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.49,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -21.41,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 15.38,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.77,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.78,
+    "b3": 2.49,
+    "b2": 2.56,
+    "b1": 2.63,
+    "delta": -0.15
+   },
+   "symbol": "SKHY"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 109.37,
+   "change_pct": -0.03,
+   "rvol": 0.78,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.98,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -3.11,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.5,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.03,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.98,
+    "b3": 0.02,
+    "b2": 0.31,
+    "b1": 0.29,
+    "delta": 1.27
+   },
+   "symbol": "SBUX"
   },
   {
    "date": "2026-12-04",
@@ -4873,7 +4480,7 @@
    "change_pct": -0.45,
    "rvol": 0.78,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4899,7 +4506,260 @@
     "pct": -0.45,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.86,
+    "b3": 0.25,
+    "b2": 0.33,
+    "b1": 0.33,
+    "delta": -0.53
+   },
    "symbol": "DBA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 345.87,
+   "change_pct": -0.28,
+   "rvol": 0.77,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.06,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -3.85,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.66,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.28,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.53,
+    "b3": 0.55,
+    "b2": 0.58,
+    "b1": 0.58,
+    "delta": 0.05
+   },
+   "symbol": "AAPL"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 451.14,
+   "change_pct": -8.01,
+   "rvol": 0.77,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 18.93,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -20.54,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.04,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -8.01,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 5.12,
+    "b3": 3.28,
+    "b2": 2.27,
+    "b1": 2.32,
+    "delta": -2.8
+   },
+   "symbol": "AMD"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 362.16,
+   "change_pct": -0.22,
+   "rvol": 0.77,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.38,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -16.59,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.4,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.22,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.58,
+    "b3": 1.66,
+    "b2": 1.35,
+    "b1": 1.35,
+    "delta": 0.77
+   },
+   "symbol": "UNH"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 11.99,
+   "change_pct": -1.4,
+   "rvol": 0.76,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 9.89,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.75,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 14.55,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.4,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.37,
+    "b3": 2.16,
+    "b2": 2.22,
+    "b1": 2.19,
+    "delta": -1.18
+   },
+   "symbol": "NU"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 91.63,
+   "change_pct": -1.41,
+   "rvol": 0.76,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -2.52,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.41,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.1,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.41,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.95,
+    "b3": 0.66,
+    "b2": 0.55,
+    "b1": 0.57,
+    "delta": -0.38
+   },
+   "symbol": "BZ=F"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 116.59,
+   "change_pct": -0.88,
+   "rvol": 0.76,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.17,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -10.8,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.49,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.88,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.46,
+    "b3": 1.27,
+    "b2": 1.14,
+    "b1": 1.16,
+    "delta": -0.3
+   },
+   "symbol": "C"
   },
   {
    "date": "2026-12-04",
@@ -4907,7 +4767,7 @@
    "change_pct": 2.66,
    "rvol": 0.76,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4933,7 +4793,137 @@
     "pct": 2.66,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.88,
+    "b3": -1.41,
+    "b2": -1.35,
+    "b1": -1.36,
+    "delta": 0.52
+   },
    "symbol": "PSQ"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 358.41,
+   "change_pct": -4.69,
+   "rvol": 0.74,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 6.2,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -20.07,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.87,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -4.69,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 2.41,
+    "b3": 2.37,
+    "b2": 2.24,
+    "b1": 2.25,
+    "delta": -0.16
+   },
+   "symbol": "TSM"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 190.62,
+   "change_pct": 1.37,
+   "rvol": 0.73,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.55,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.47,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.02,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.37,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.83,
+    "b3": 0.9,
+    "b2": 0.75,
+    "b1": 0.77,
+    "delta": -0.06
+   },
+   "symbol": "PM"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 37.78,
+   "change_pct": 1.23,
+   "rvol": 0.73,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Envolvente alcista",
+    "dir": "up",
+    "pct": 3.67,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.91,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 11.14,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.23,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.3,
+    "b3": 1.45,
+    "b2": 1.68,
+    "b1": 1.76,
+    "delta": 0.46
+   },
+   "symbol": "COME.BA"
   },
   {
    "date": "2026-12-04",
@@ -4941,7 +4931,7 @@
    "change_pct": 1.3,
    "rvol": 0.72,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -4967,7 +4957,55 @@
     "pct": 1.3,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.71,
+    "b3": -0.42,
+    "b2": -0.13,
+    "b1": -0.13,
+    "delta": 1.58
+   },
    "symbol": "MCD"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 7.86,
+   "change_pct": -1.5,
+   "rvol": 0.72,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.0,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -8.4,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 13.13,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.5,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.14,
+    "b3": 1.5,
+    "b2": 1.67,
+    "b1": 1.67,
+    "delta": -1.47
+   },
+   "symbol": "PAGS"
   },
   {
    "date": "2026-12-04",
@@ -4975,7 +5013,7 @@
    "change_pct": 1.34,
    "rvol": 0.72,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5001,7 +5039,55 @@
     "pct": 1.34,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.91,
+    "b3": -0.04,
+    "b2": 0.16,
+    "b1": 0.16,
+    "delta": 1.07
+   },
    "symbol": "WELL"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 270.11,
+   "change_pct": 0.7,
+   "rvol": 0.72,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.45,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -2.95,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.68,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.7,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.83,
+    "b3": 0.21,
+    "b2": 0.24,
+    "b1": 0.21,
+    "delta": 1.04
+   },
+   "symbol": "CAH"
   },
   {
    "date": "2026-12-04",
@@ -5009,7 +5095,7 @@
    "change_pct": -0.33,
    "rvol": 0.71,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5035,6 +5121,13 @@
     "pct": -0.33,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.14,
+    "b3": -0.09,
+    "b2": 0.1,
+    "b1": 0.1,
+    "delta": 1.24
+   },
    "symbol": "TMUS"
   },
   {
@@ -5043,7 +5136,7 @@
    "change_pct": 0.13,
    "rvol": 0.7,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5069,7 +5162,137 @@
     "pct": 0.13,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 1.55,
+    "b3": 1.05,
+    "b2": 0.82,
+    "b1": 0.83,
+    "delta": -0.72
+   },
    "symbol": "XLE"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 430.97,
+   "change_pct": 0.15,
+   "rvol": 0.68,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.74,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -5.61,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 6.89,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.15,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.1,
+    "b3": 0.56,
+    "b2": 0.7,
+    "b1": 0.69,
+    "delta": 0.79
+   },
+   "symbol": "V"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 17.01,
+   "change_pct": 0.92,
+   "rvol": 0.68,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -10.64,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -19.94,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 12.26,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.92,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.27,
+    "b3": 1.41,
+    "b2": 1.8,
+    "b1": 1.78,
+    "delta": 2.05
+   },
+   "symbol": "UPST"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 13.73,
+   "change_pct": 0.44,
+   "rvol": 0.67,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -1.35,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -8.78,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.0,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.44,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.83,
+    "b3": 0.55,
+    "b2": 0.26,
+    "b1": 0.28,
+    "delta": 1.11
+   },
+   "symbol": "VOD"
   },
   {
    "date": "2026-12-04",
@@ -5077,7 +5300,7 @@
    "change_pct": -1.63,
    "rvol": 0.67,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5103,7 +5326,137 @@
     "pct": -1.63,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.75,
+    "b3": -0.76,
+    "b2": -0.23,
+    "b1": -0.27,
+    "delta": 0.48
+   },
    "symbol": "PDD"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 27.94,
+   "change_pct": -8.06,
+   "rvol": 0.66,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.84,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -28.62,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 15.38,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -8.06,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.72,
+    "b3": 3.15,
+    "b2": 3.18,
+    "b1": 3.22,
+    "delta": -0.5
+   },
+   "symbol": "ASTS"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 177.92,
+   "change_pct": -2.12,
+   "rvol": 0.65,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.74,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.58,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 19.99,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.12,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 4.35,
+    "b3": 2.3,
+    "b2": 2.66,
+    "b1": 2.65,
+    "delta": -1.7
+   },
+   "symbol": "PLTR"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 355.17,
+   "change_pct": -5.59,
+   "rvol": 0.64,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.87,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -19.3,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 14.01,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.59,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 5.56,
+    "b3": 2.91,
+    "b2": 2.77,
+    "b1": 2.86,
+    "delta": -2.7
+   },
+   "symbol": "DELL"
   },
   {
    "date": "2026-12-04",
@@ -5111,7 +5464,7 @@
    "change_pct": 0.51,
    "rvol": 0.64,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5137,7 +5490,547 @@
     "pct": 0.51,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -0.09,
+    "b3": -0.26,
+    "b2": -0.01,
+    "b1": -0.03,
+    "delta": 0.06
+   },
    "symbol": "TGT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 59.13,
+   "change_pct": -7.97,
+   "rvol": 0.64,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 9.34,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -20.18,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 14.17,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -7.97,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.93,
+    "b3": 2.57,
+    "b2": 2.56,
+    "b1": 2.64,
+    "delta": -1.29
+   },
+   "symbol": "HUT"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 10.16,
+   "change_pct": 0.49,
+   "rvol": 0.64,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -23.13,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -22.86,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 8.17,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.49,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -2.91,
+    "b3": 0.91,
+    "b2": 1.29,
+    "b1": 1.32,
+    "delta": 4.23
+   },
+   "symbol": "MUX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 7.25,
+   "change_pct": -1.23,
+   "rvol": 0.63,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.46,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.72,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 13.29,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.23,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 4.29,
+    "b3": 1.83,
+    "b2": 1.96,
+    "b1": 1.93,
+    "delta": -2.36
+   },
+   "symbol": "STNE"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 63.53,
+   "change_pct": -1.34,
+   "rvol": 0.63,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.84,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -18.63,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 8.89,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.34,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 0.51,
+    "b3": 1.53,
+    "b2": 1.68,
+    "b1": 1.71,
+    "delta": 1.2
+   },
+   "symbol": "COPX"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1479.54,
+   "change_pct": -1.13,
+   "rvol": 0.62,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.23,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -9.15,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 13.13,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.13,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.96,
+    "b3": 1.06,
+    "b2": 1.49,
+    "b1": 1.48,
+    "delta": -0.48
+   },
+   "symbol": "MELI"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 159.82,
+   "change_pct": -1.46,
+   "rvol": 0.61,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.71,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -8.52,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.69,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.46,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.07,
+    "b3": 1.01,
+    "b2": 1.01,
+    "b1": 1.01,
+    "delta": -0.06
+   },
+   "symbol": "ESGU"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 188.73,
+   "change_pct": -1.85,
+   "rvol": 0.59,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.55,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -18.52,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.85,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.85,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.3,
+    "b3": 2.39,
+    "b2": 2.13,
+    "b1": 2.13,
+    "delta": -1.17
+   },
+   "symbol": "TWLO"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 129.05,
+   "change_pct": -3.49,
+   "rvol": 0.59,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 6.58,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -13.35,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 6.42,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.49,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.55,
+    "b3": 2.07,
+    "b2": 1.76,
+    "b1": 1.78,
+    "delta": -1.77
+   },
+   "symbol": "VST"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 36.93,
+   "change_pct": 1.51,
+   "rvol": 0.57,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -8.71,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -11.72,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 15.3,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.51,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -3.25,
+    "b3": 0.08,
+    "b2": 0.9,
+    "b1": 0.9,
+    "delta": 4.15
+   },
+   "symbol": "GFI"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 112.93,
+   "change_pct": -5.6,
+   "rvol": 0.57,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.49,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -17.27,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 11.34,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.6,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.77,
+    "b3": 2.29,
+    "b2": 2.26,
+    "b1": 2.33,
+    "delta": -1.44
+   },
+   "symbol": "GLW"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 85.38,
+   "change_pct": -2.15,
+   "rvol": 0.56,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -13.77,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.09,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.61,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -2.15,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -2.53,
+    "b3": 0.46,
+    "b2": 0.98,
+    "b1": 0.96,
+    "delta": 3.49
+   },
+   "symbol": "BABA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 31.15,
+   "change_pct": -0.67,
+   "rvol": 0.55,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.75,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -11.42,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 16.05,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.67,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.84,
+    "b3": 1.42,
+    "b2": 1.79,
+    "b1": 1.78,
+    "delta": -0.06
+   },
+   "symbol": "EWZ"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 15.17,
+   "change_pct": -1.62,
+   "rvol": 0.55,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.89,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -12.46,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": 6.58,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.62,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": -0.89,
+    "b3": 0.82,
+    "b2": 0.96,
+    "b1": 0.98,
+    "delta": 1.87
+   },
+   "symbol": "ICLN"
   },
   {
    "date": "2026-12-04",
@@ -5145,7 +6038,7 @@
    "change_pct": 1.84,
    "rvol": 0.52,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5171,7 +6064,137 @@
     "pct": 1.84,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -1.21,
+    "b3": -1.11,
+    "b2": -0.83,
+    "b1": -0.83,
+    "delta": 0.38
+   },
    "symbol": "SH.BA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 12.77,
+   "change_pct": 0.08,
+   "rvol": 0.46,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.21,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -18.15,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 7.74,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.08,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.34,
+    "b3": 1.51,
+    "b2": 1.64,
+    "b1": 1.68,
+    "delta": 0.34
+   },
+   "symbol": "EDN"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 306.53,
+   "change_pct": 0.57,
+   "rvol": 0.37,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.71,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -14.32,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 11.2,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.57,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 3.95,
+    "b3": 2.3,
+    "b2": 2.17,
+    "b1": 2.17,
+    "delta": -1.78
+   },
+   "symbol": "NTRA"
+  },
+  {
+   "date": "2026-12-04",
+   "close": 30.5,
+   "change_pct": -0.46,
+   "rvol": 0.34,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.56,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -10.33,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 9.18,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": -0.46,
+    "date": "2026-12-04"
+   },
+   "beta": {
+    "b4": 1.03,
+    "b3": 1.14,
+    "b2": 1.27,
+    "b1": 1.26,
+    "delta": 0.23
+   },
+   "symbol": "ILF"
   },
   {
    "date": "2026-12-04",
@@ -5179,7 +6202,7 @@
    "change_pct": -0.76,
    "rvol": 0.31,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5205,7 +6228,55 @@
     "pct": -0.76,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 3.14,
+    "b3": 1.46,
+    "b2": 1.63,
+    "b1": 1.6,
+    "delta": -1.54
+   },
    "symbol": "NU.BA"
+  },
+  {
+   "date": "2026-12-06",
+   "close": 5.7,
+   "change_pct": 0.74,
+   "rvol": null,
+   "high_volume": false,
+   "categoria": "negativa",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 2.49,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": 5.19,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": "Envolvente bajista",
+    "dir": "down",
+    "pct": -4.77,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.74,
+    "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": -0.37,
+    "b3": -0.47,
+    "b2": -0.6,
+    "b1": -0.61,
+    "delta": -0.24
+   },
+   "symbol": "USDBRL=X"
   },
   {
    "date": "2026-12-04",
@@ -5213,7 +6284,7 @@
    "change_pct": 17.39,
    "rvol": null,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5239,6 +6310,13 @@
     "pct": 17.39,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": -10.39,
+    "b3": -9.87,
+    "b2": -8.93,
+    "b1": -8.97,
+    "delta": 1.42
+   },
    "symbol": "^VIX"
   },
   {
@@ -5247,7 +6325,7 @@
    "change_pct": 0.22,
    "rvol": null,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5273,6 +6351,13 @@
     "pct": 0.22,
     "date": "2026-12-06"
    },
+   "beta": {
+    "b4": 0.13,
+    "b3": -0.07,
+    "b2": 0.02,
+    "b1": 0.02,
+    "delta": -0.11
+   },
    "symbol": "ARS=X"
   },
   {
@@ -5281,7 +6366,7 @@
    "change_pct": -0.13,
    "rvol": null,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5307,6 +6392,13 @@
     "pct": -0.13,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.19,
+    "b3": 0.04,
+    "b2": 0.02,
+    "b1": 0.02,
+    "delta": -0.17
+   },
    "symbol": "DX-Y.NYB"
   },
   {
@@ -5315,7 +6407,7 @@
    "change_pct": 0.22,
    "rvol": null,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5341,6 +6433,13 @@
     "pct": 0.22,
     "date": "2026-12-04"
    },
+   "beta": {
+    "b4": 0.13,
+    "b3": 0.09,
+    "b2": 0.11,
+    "b1": 0.1,
+    "delta": -0.03
+   },
    "symbol": "JPY=X"
   },
   {
@@ -5349,7 +6448,7 @@
    "change_pct": 0.1,
    "rvol": null,
    "high_volume": false,
-   "has_signal": false,
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
     "pattern": null,
@@ -5374,6 +6473,13 @@
     "dir": null,
     "pct": 0.1,
     "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": -0.19,
+    "b3": -0.04,
+    "b2": -0.02,
+    "b1": -0.02,
+    "delta": 0.17
    },
    "symbol": "EURUSD=X"
   }
