@@ -217,3 +217,15 @@ fetch("data.json?t=" + Date.now())
     if (d.asof) $("fecha-vela").textContent = "Última vela: " + d.asof;
     if (d.updated) {
       const f = new Date(d.updated);
+      $("actualizado").textContent = "Actualizado: " + f.toLocaleString("es-AR", { dateStyle: "medium", timeStyle: "short" });
+    }
+    if (d.errors && d.errors.length) {
+      $("errores").hidden = false;
+      $("errores").textContent = "Sin datos para: " + d.errors.join(", ");
+    }
+    pintar();
+  })
+  .catch(() => { $("actualizado").textContent = "Error al cargar data.json"; });
+</script>
+</body>
+</html>
