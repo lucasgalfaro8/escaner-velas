@@ -114,3 +114,134 @@
   <p class="sub" id="errores" hidden></p>
 </main>
 <script>
+const $ = (id) => document.getElementById(id);
+let datos = null, vistaActual = "pos", sectorActual = "TODOS";
+
+(function tema() {
+  try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  $("tema").addEventListener("click", () => {
+    const oscuro = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim() === "#0b0e14";
+    const nuevo = oscuro ? "light" : "dark";
+    document.documentElement.dataset.theme = nuevo;
+    try { localStorage.setItem("tema", nuevo); } catch (e) {}
+  });
+})();
+
+function celdaSimbolo(x) {
+  const td = document.createElement("td");
+  const s = document.createElement("span"); s.className = "sym"; s.textContent = x.symbol;
+  const sec = document.createElement("span"); sec.className = "sec-tag"; sec.textContent = x.sector || "";
+  td.appendChild(s); td.appendChild(sec);
+  return td;
+}
+
+function renderVela(td, v) {
+  const wrap = document.createElement("div");
+  wrap.className = "cell-stack";
+  if (v && v.pattern) {
+    const b = document.createElement("span");
+    b.className = "badge " + (v.dir === "up" ? "b-up" : "b-down");
+    b.textContent = v.pattern;
+    wrap.appendChild(b);
+  }
+  const pct = document.createElement("span");
+  const val = v ? v.pct : 0;
+  pct.className = "pct-mini " + (val > 0 ? "pos" : val < 0 ? "neg" : "none");
+  pct.textContent = (val > 0 ? "+" : "") + val.toLocaleString("es-AR", { minimumFractionDigits: 2 }) + "%" + (v && v.date ? ` (${v.date})` : "");
+  wrap.appendChild(pct);
+  td.appendChild(wrap);
+}
+
+function filtrarItems(lista) {
+  return lista.filter(x => sectorActual === "TODOS" || x.sector === sectorActual);
+}
+
+function pintarVelas() {
+  const tbody = $("filas-velas"); tbody.textContent = "";
+  const items = filtrarItems(datos.items).filter(x => {
+    if (vistaActual === "pos") return x.categoria === "positiva";
+    if (vistaActual === "neg") return x.categoria === "negativa";
+    return true;
+  });
+  $("vacio").hidden = items.length > 0;
+  if (!items.length) $("vacio").textContent = "No hay activos en esta categoría / sector.";
+
+  for (const x of items) {
+    const tr = document.createElement("tr");
+    tr.appendChild(celdaSimbolo(x));
+    for (const k of ["sem4", "sem3", "sem2", "ultima"]) {
+      const td = document.createElement("td");
+      if (k === "ultima") td.className = "col-last";
+      renderVela(td, x[k]); tr.appendChild(td);
+    }
+    const tdClose = document.createElement("td"); tdClose.textContent = x.close.toLocaleString("es-AR", { minimumFractionDigits: 2 }); tdClose.className = "num"; tr.appendChild(tdClose);
+    const tdRvol = document.createElement("td"); tdRvol.textContent = x.rvol == null ? "s/d" : x.rvol.toLocaleString("es-AR", { minimumFractionDigits: 2 }) + "x"; tdRvol.className = "num " + (x.high_volume ? "hv" : ""); tr.appendChild(tdRvol);
+    tbody.appendChild(tr);
+  }
+}
+
+function pintarBeta() {
+  const tbody = $("filas-beta"); tbody.textContent = "";
+  const conBeta = filtrarItems(datos.items).filter(x => x.beta && x.beta.b1 !== null).sort((a, b) => b.beta.b1 - a.beta.b1);
+  for (const x of conBeta) {
+    const b = x.beta;
+    const tr = document.createElement("tr");
+    const fmt = (v) => v == null ? "–" : v.toLocaleString("es-AR", { minimumFractionDigits: 2 });
+    const celda = (txt, cls) => { const td = document.createElement("td"); td.textContent = txt; if (cls) td.className = cls; tr.appendChild(td); };
+    tr.appendChild(celdaSimbolo(x));
+    celda(fmt(b.b4), "num");
+    celda(fmt(b.b3), "num");
+    celda(fmt(b.b2), "num");
+    celda(fmt(b.b1), "num col-last " + (b.b1 >= 1.3 ? "hv" : ""));
+    const dTxt = (b.delta > 0 ? "+" : "") + fmt(b.delta);
+    celda(dTxt, "num " + (b.delta > 0 ? "pos" : b.delta < 0 ? "neg" : "none"));
+    const tdPerf = document.createElement("td");
+    const badge = document.createElement("span");
+    if (b.b1 >= 1.3) { badge.className = "badge b-down"; badge.textContent = "Agresiva (Alta beta)"; }
+    else if (b.b1 >= 0.8) { badge.className = "badge b-up"; badge.textContent = "Neutral / Mercado"; }
+    else { badge.className = "badge"; badge.style.background = "var(--panel-2)"; badge.textContent = "Defensiva / Baja beta"; }
+    tdPerf.appendChild(badge); tr.appendChild(tdPerf);
+    tbody.appendChild(tr);
+  }
+}
+
+function refrescar() {
+  if (!datos) return;
+  const sub = filtrarItems(datos.items);
+  $("s-total").textContent = sub.length;
+  $("s-pos").textContent = sub.filter(x => x.categoria === "positiva").length;
+  $("s-neg").textContent = sub.filter(x => x.categoria === "negativa").length;
+  if (vistaActual === "beta") pintarBeta(); else pintarVelas();
+}
+
+function cambiarVista(v) {
+  vistaActual = v;
+  ["pos", "neg", "beta", "todos"].forEach(k => $("btn-" + k).setAttribute("aria-pressed", k === v));
+  $("vista-velas").hidden = (v === "beta");
+  $("vista-beta").hidden = (v !== "beta");
+  refrescar();
+}
+["pos", "neg", "beta", "todos"].forEach(k => $("btn-" + k).addEventListener("click", () => cambiarVista(k)));
+$("filtro-sector").addEventListener("change", (e) => { sectorActual = e.target.value; refrescar(); });
+
+fetch("data.json?t=" + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    datos = d;
+    const sel = $("filtro-sector");
+    (d.sectores || []).forEach(s => {
+      const opt = document.createElement("option");
+      opt.value = s; opt.textContent = s; sel.appendChild(opt);
+    });
+    if (d.asof) $("fecha-vela").textContent = "Última vela: " + d.asof;
+    if (d.updated) {
+      const f = new Date(d.updated);
+      $("actualizado").textContent = "Actualizado: " + f.toLocaleString("es-AR", { dateStyle: "medium", timeStyle: "short" });
+    }
+    if (d.errors && d.errors.length) {
+      $("errores").hidden = false;
+      $("errores").textContent = "Sin datos para: " + d.errors.join(", ");
+    }
+    refrescar();
+  })
+  .catch(() => { $("actualizado").textContent = "Error al cargar data.json"; });
