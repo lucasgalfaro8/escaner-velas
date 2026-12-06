@@ -1,19 +1,16 @@
-"""Escaner multi-temporal de velas: Semana 4, Semana 3, Semana 2 y Ultima vela diaria.
-
-Lee los simbolos de tickers.txt, descarga velas diarias y semanales de Yahoo Finance,
-detecta patrones alcistas y bajistas (incluyendo caidas fuertes con cuerpo/volumen)
-y guarda los resultados en docs/data.json.
-"""
+"""Escaner multi-temporal de velas y Rolling Beta semanal (12 semanas vs S&P 500)."""
 import json
 import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 RAIZ = Path(__file__).parent
-MIN_RVOL = 1.2  # RVOL a partir del cual se considera volumen alto
+MIN_RVOL = 1.2
+VENTANA_BETA = 12  # Semanas para el calculo del Rolling Beta
 
 
 def leer_simbolos(ruta):
@@ -26,7 +23,6 @@ def leer_simbolos(ruta):
 
 
 def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
-    """Evalua una vela especifica (indice i) dentro de arrays numpy OHLCV."""
     if i < 10:
         return {"pattern": None, "dir": None, "pct": 0.0, "date": ""}
 
@@ -37,7 +33,6 @@ def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
     cuerpo_prev = abs(c[i - 1] - o[i - 1])
     cambio = float((c[i] / c[i - 1] - 1) * 100) if c[i - 1] != 0 else 0.0
 
-    # --- PATRONES ALCISTAS ---
     env_alcista = bool(
         c[i] > o[i] and c[i - 1] < o[i - 1]
         and o[i] <= c[i - 1] and c[i] >= o[i - 1]
@@ -49,7 +44,6 @@ def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
         and l[i] <= l[i - 6:i + 1].min() and c[i - 1] < c[i - 5]
     )
 
-    # --- PATRONES BAJISTAS ---
     env_bajista = bool(
         c[i] < o[i] and c[i - 1] > o[i - 1]
         and o[i] >= c[i - 1] and c[i] <= o[i - 1]
@@ -61,13 +55,10 @@ def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
         and h[i] >= h[i - 6:i + 1].max() and c[i - 1] > c[i - 5]
     )
 
-    # Caida fuerte / ruptura bajista (captura movimientos como NVDA sin patron clasico)
     umbral_caida = -4.0 if es_semanal else -2.5
     cierre_en_minimos = rango > 0 and (c[i] - l[i]) / rango <= 0.25
     rompe_min_prev = c[i] < l[i - 1] and c[i] < o[i]
-    caida_fuerte = bool(
-        cambio <= umbral_caida and cierre_en_minimos and rompe_min_prev
-    )
+    caida_fuerte = bool(cambio <= umbral_caida and cierre_en_minimos and rompe_min_prev)
 
     if env_alcista:
         patron, direccion = "Envolvente alcista", "up"
@@ -82,21 +73,37 @@ def evaluar_vela(o, h, l, c, v, i, es_semanal=False):
     else:
         patron, direccion = None, None
 
-    return {
-        "pattern": patron,
-        "dir": direccion,
-        "pct": round(cambio, 2),
-    }
+    return {"pattern": patron, "dir": direccion, "pct": round(cambio, 2)}
 
 
-def analizar_activo(df_d, df_w):
-    """Combina las ultimas 3 semanas cerradas/en curso (Sem 4, Sem 3, Sem 2) + Ultima vela diaria."""
+def calcular_rolling_beta(df_w, ret_bench):
+    """Calcula el Beta movil de 12 semanas para Sem 4, Sem 3, Sem 2 y Ultima semana."""
+    ret_act = df_w["Close"].pct_change().dropna()
+    alineado = pd.DataFrame({"act": ret_act, "mkt": ret_bench}).dropna()
+    if len(alineado) < VENTANA_BETA + 4:
+        return {"b4": None, "b3": None, "b2": None, "b1": None, "delta": None}
+
+    cov = alineado["act"].rolling(VENTANA_BETA).cov(alineado["mkt"])
+    var = alineado["mkt"].rolling(VENTANA_BETA).var()
+    beta_serie = (cov / var).replace([np.inf, -np.inf], np.nan).dropna()
+
+    if len(beta_serie) < 4:
+        return {"b4": None, "b3": None, "b2": None, "b1": None, "delta": None}
+
+    b4 = round(float(beta_serie.iloc[-4]), 2)
+    b3 = round(float(beta_serie.iloc[-3]), 2)
+    b2 = round(float(beta_serie.iloc[-2]), 2)
+    b1 = round(float(beta_serie.iloc[-1]), 2)
+    delta = round(b1 - b4, 2)
+    return {"b4": b4, "b3": b3, "b2": b2, "b1": b1, "delta": delta}
+
+
+def analizar_activo(df_d, df_w, ret_bench):
     df_d = df_d.dropna(subset=["Open", "High", "Low", "Close"]).copy()
     df_w = df_w.dropna(subset=["Open", "High", "Low", "Close"]).copy()
-    if len(df_d) < 25 or len(df_w) < 15:
+    if len(df_d) < 25 or len(df_w) < 16:
         return None
 
-    # Diario (ultima vela)
     od, hd, ld, cd, vd = (df_d[k].to_numpy(dtype=float) for k in ["Open", "High", "Low", "Close", "Volume"])
     id_last = len(df_d) - 1
     ult_vela = evaluar_vela(od, hd, ld, cd, vd, id_last, es_semanal=False)
@@ -105,20 +112,26 @@ def analizar_activo(df_d, df_w):
     prom_vol = vd[id_last - 20:id_last].mean()
     rvol = float(vd[id_last] / prom_vol) if prom_vol and prom_vol > 0 else None
 
-    # Semanal (Semana 4 = -4, Semana 3 = -3, Semana 2 = -2; -1 es la semana en curso que se refleja en ultima vela)
     ow, hw, lw, cw, vw = (df_w[k].to_numpy(dtype=float) for k in ["Open", "High", "Low", "Close", "Volume"])
     nw = len(df_w)
 
     sem4 = evaluar_vela(ow, hw, lw, cw, vw, nw - 4, es_semanal=True)
     sem4["date"] = df_w.index[-4].strftime("%d/%m")
-
     sem3 = evaluar_vela(ow, hw, lw, cw, vw, nw - 3, es_semanal=True)
     sem3["date"] = df_w.index[-3].strftime("%d/%m")
-
     sem2 = evaluar_vela(ow, hw, lw, cw, vw, nw - 2, es_semanal=True)
     sem2["date"] = df_w.index[-2].strftime("%d/%m")
 
-    tiene_alguna_senal = any(x["pattern"] is not None for x in [sem4, sem3, sem2, ult_vela])
+    # Clasificacion de categoria (prioriza ultima vela, luego semana 2)
+    dir_principal = ult_vela["dir"] or sem2["dir"]
+    if dir_principal == "up":
+        categoria = "positiva"
+    elif dir_principal == "down":
+        categoria = "negativa"
+    else:
+        categoria = "neutra"
+
+    beta_info = calcular_rolling_beta(df_w, ret_bench)
 
     return {
         "date": ult_vela["date"],
@@ -126,12 +139,13 @@ def analizar_activo(df_d, df_w):
         "change_pct": ult_vela["pct"],
         "rvol": round(rvol, 2) if rvol is not None else None,
         "high_volume": bool(rvol is not None and rvol >= MIN_RVOL),
-        "has_signal": tiene_alguna_senal,
+        "categoria": categoria,
         "has_last_signal": ult_vela["pattern"] is not None,
         "sem4": sem4,
         "sem3": sem3,
         "sem2": sem2,
         "ultima": ult_vela,
+        "beta": beta_info,
     }
 
 
@@ -149,12 +163,19 @@ def bajar(simbolo):
 
 
 def main():
+    import yfinance as yf
+
+    # Benchmark S&P 500 para Rolling Beta
+    df_bench = yf.Ticker("^GSPC").history(period="1y", interval="1wk", auto_adjust=False)
+    df_bench.index = pd.to_datetime(df_bench.index).tz_localize(None)
+    ret_bench = df_bench["Close"].pct_change().dropna()
+
     simbolos = leer_simbolos(RAIZ / "tickers.txt")
     items, errores = [], []
     for s in simbolos:
         try:
             datos = bajar(s)
-            res = analizar_activo(*datos) if datos is not None else None
+            res = analizar_activo(*datos, ret_bench) if datos is not None else None
         except Exception as e:
             print(f"{s}: error {e}", file=sys.stderr)
             res = None
@@ -163,23 +184,22 @@ def main():
         else:
             res["symbol"] = s
             items.append(res)
-        time.sleep(0.4)
+        time.sleep(0.35)
 
-    # Ordena primero los que tienen senal en la ultima vela, luego los que tienen senal semanal, y por RVOL
-    items.sort(key=lambda x: (not x["has_last_signal"], not x["has_signal"], -(x["rvol"] or 0)))
+    items.sort(key=lambda x: (not x["has_last_signal"], -(x["rvol"] or 0)))
 
     salida = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "asof": max((x["date"] for x in items), default=None),
         "total": len(simbolos),
-        "con_senal": sum(1 for x in items if x["has_last_signal"]),
-        "con_senal_4t": sum(1 for x in items if x["has_signal"]),
+        "positivas": sum(1 for x in items if x["categoria"] == "positiva"),
+        "negativas": sum(1 for x in items if x["categoria"] == "negativa"),
         "items": items,
         "errors": errores,
     }
     (RAIZ / "docs").mkdir(exist_ok=True)
     (RAIZ / "docs" / "data.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(items)} analizados, {salida['con_senal']} en ultima vela, {salida['con_senal_4t']} en 4 tiempos, {len(errores)} con error")
+    print(f"{len(items)} analizados | Positivas: {salida['positivas']} | Negativas: {salida['negativas']}")
 
 
 if __name__ == "__main__":
