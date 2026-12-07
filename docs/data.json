@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T23:20:30+00:00",
- "asof": "2026-12-06",
+ "updated": "2026-12-07T03:14:53+00:00",
+ "asof": "2026-12-07",
  "total": 161,
  "sectores": [
   "FOREX",
@@ -24,7 +24,7 @@
   "COBERTURA INVERSA Y APALANCAMIENTO",
   "COMMODITIES"
  ],
- "positivas": 13,
+ "positivas": 14,
  "negativas": 30,
  "items": [
   {
@@ -320,48 +320,6 @@
    },
    "symbol": "SUPV",
    "sector": "ARGENTINA"
-  },
-  {
-   "date": "2026-12-04",
-   "close": 5241.55,
-   "change_pct": -5.01,
-   "rvol": 1.13,
-   "high_volume": false,
-   "categoria": "negativa",
-   "has_last_signal": true,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 4.56,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -7.95,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.94,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": "Envolvente bajista",
-    "dir": "down",
-    "pct": -5.01,
-    "date": "2026-12-04"
-   },
-   "beta": {
-    "b4": 2.85,
-    "b3": 1.23,
-    "b2": 1.02,
-    "b1": 1.06,
-    "delta": -1.79
-   },
-   "symbol": "^KS11",
-   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -1370,6 +1328,48 @@
    },
    "symbol": "CORN",
    "sector": "COMMODITIES"
+  },
+  {
+   "date": "2026-12-07",
+   "close": 92.96,
+   "change_pct": 1.45,
+   "rvol": 0.04,
+   "high_volume": false,
+   "categoria": "positiva",
+   "has_last_signal": true,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.41,
+    "date": "16/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": 3.1,
+    "date": "23/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.99,
+    "date": "30/11"
+   },
+   "ultima": {
+    "pattern": "Envolvente alcista",
+    "dir": "up",
+    "pct": 1.45,
+    "date": "2026-12-07"
+   },
+   "beta": {
+    "b4": 0.95,
+    "b3": 0.66,
+    "b2": 0.55,
+    "b1": 0.57,
+    "delta": -0.38
+   },
+   "symbol": "BZ=F",
+   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
@@ -2590,6 +2590,48 @@
    "sector": "ÍNDICES Y MACRO"
   },
   {
+   "date": "2026-12-07",
+   "close": 1462.44,
+   "change_pct": 10.13,
+   "rvol": 1.0,
+   "high_volume": false,
+   "categoria": "negativa",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.23,
+    "date": "16/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -3.86,
+    "date": "23/11"
+   },
+   "sem2": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -19.75,
+    "date": "30/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 10.13,
+    "date": "2026-12-07"
+   },
+   "beta": {
+    "b4": -0.59,
+    "b3": 0.2,
+    "b2": 0.05,
+    "b1": 0.01,
+    "delta": 0.6
+   },
+   "symbol": "ETH-USD",
+   "sector": "CRIPTOMONEDAS"
+  },
+  {
    "date": "2026-12-04",
    "close": 450.0,
    "change_pct": -3.66,
@@ -2630,48 +2672,6 @@
    },
    "symbol": "MSFT",
    "sector": "MAG7 + ETF"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 1435.0,
-   "change_pct": 8.07,
-   "rvol": 0.99,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": -13.46,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.23,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.86,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 8.07,
-    "date": "2026-12-06"
-   },
-   "beta": {
-    "b4": -0.59,
-    "b3": 0.2,
-    "b2": 0.05,
-    "b1": 0.03,
-    "delta": 0.62
-   },
-   "symbol": "ETH-USD",
-   "sector": "CRIPTOMONEDAS"
   },
   {
    "date": "2026-12-04",
@@ -3052,6 +3052,48 @@
    "sector": "COMMODITIES"
   },
   {
+   "date": "2026-12-07",
+   "close": 46906.82,
+   "change_pct": 9.04,
+   "rvol": 0.94,
+   "high_volume": false,
+   "categoria": "negativa",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": -6.34,
+    "date": "16/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.97,
+    "date": "23/11"
+   },
+   "sem2": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -28.25,
+    "date": "30/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 9.04,
+    "date": "2026-12-07"
+   },
+   "beta": {
+    "b4": -0.48,
+    "b3": 0.31,
+    "b2": 0.19,
+    "b1": 0.11,
+    "delta": 0.59
+   },
+   "symbol": "BTC-USD",
+   "sector": "CRIPTOMONEDAS"
+  },
+  {
    "date": "2026-12-04",
    "close": 727.08,
    "change_pct": -4.47,
@@ -3218,48 +3260,6 @@
    },
    "symbol": "^GSPC",
    "sector": "ÍNDICES Y MACRO"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 46277.89,
-   "change_pct": 7.58,
-   "rvol": 0.92,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Caída fuerte",
-    "dir": "down",
-    "pct": -12.44,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -6.34,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.97,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 7.58,
-    "date": "2026-12-06"
-   },
-   "beta": {
-    "b4": -0.48,
-    "b3": 0.31,
-    "b2": 0.19,
-    "b1": 0.12,
-    "delta": 0.6
-   },
-   "symbol": "BTC-USD",
-   "sector": "CRIPTOMONEDAS"
   },
   {
    "date": "2026-12-04",
@@ -6118,6 +6118,48 @@
    "sector": "COBERTURA INVERSA Y APALANCAMIENTO"
   },
   {
+   "date": "2026-12-07",
+   "close": 5256.14,
+   "change_pct": 0.28,
+   "rvol": 0.48,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": null,
+    "dir": null,
+    "pct": 4.56,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": "Caída fuerte",
+    "dir": "down",
+    "pct": -7.95,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.94,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.28,
+    "date": "2026-12-07"
+   },
+   "beta": {
+    "b4": 2.85,
+    "b3": 1.23,
+    "b2": 1.02,
+    "b1": 1.06,
+    "delta": -1.79
+   },
+   "symbol": "^KS11",
+   "sector": "ÍNDICES Y MACRO"
+  },
+  {
    "date": "2026-12-04",
    "close": 12.77,
    "change_pct": 0.08,
@@ -6287,9 +6329,9 @@
   },
   {
    "date": "2026-12-06",
-   "close": 3783.3,
-   "change_pct": 0.0,
-   "rvol": 0.01,
+   "close": 3805.0,
+   "change_pct": 0.57,
+   "rvol": 0.14,
    "high_volume": false,
    "categoria": "neutra",
    "has_last_signal": false,
@@ -6314,7 +6356,7 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 0.0,
+    "pct": 0.57,
     "date": "2026-12-06"
    },
    "beta": {
@@ -6329,6 +6371,48 @@
   },
   {
    "date": "2026-12-06",
+   "close": 84.23,
+   "change_pct": 1.3,
+   "rvol": 0.05,
+   "high_volume": false,
+   "categoria": "neutra",
+   "has_last_signal": false,
+   "sem4": {
+    "pattern": "Martillo",
+    "dir": "up",
+    "pct": -2.5,
+    "date": "09/11"
+   },
+   "sem3": {
+    "pattern": null,
+    "dir": null,
+    "pct": -5.17,
+    "date": "16/11"
+   },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.07,
+    "date": "23/11"
+   },
+   "ultima": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.3,
+    "date": "2026-12-06"
+   },
+   "beta": {
+    "b4": -0.47,
+    "b3": 0.45,
+    "b2": 0.21,
+    "b1": 0.25,
+    "delta": 0.72
+   },
+   "symbol": "CL=F",
+   "sector": "ÍNDICES Y MACRO"
+  },
+  {
+   "date": "2026-12-07",
    "close": 1621.0,
    "change_pct": 0.22,
    "rvol": null,
@@ -6338,26 +6422,26 @@
    "sem4": {
     "pattern": null,
     "dir": null,
-    "pct": 0.14,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
     "pct": 1.42,
     "date": "16/11"
    },
-   "sem2": {
+   "sem3": {
     "pattern": null,
     "dir": null,
     "pct": 1.8,
     "date": "23/11"
    },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 1.52,
+    "date": "30/11"
+   },
    "ultima": {
     "pattern": null,
     "dir": null,
     "pct": 0.22,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    },
    "beta": {
     "b4": 0.13,
@@ -6371,8 +6455,8 @@
   },
   {
    "date": "2026-12-06",
-   "close": 104.97,
-   "change_pct": 0.07,
+   "close": 105.05,
+   "change_pct": 0.14,
    "rvol": null,
    "high_volume": false,
    "categoria": "neutra",
@@ -6398,7 +6482,7 @@
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 0.07,
+    "pct": 0.14,
     "date": "2026-12-06"
    },
    "beta": {
@@ -6412,36 +6496,36 @@
    "sector": "FOREX"
   },
   {
-   "date": "2026-12-06",
-   "close": 5.68,
-   "change_pct": 0.46,
+   "date": "2026-12-07",
+   "close": 5.7,
+   "change_pct": 0.74,
    "rvol": null,
    "high_volume": false,
-   "categoria": "negativa",
+   "categoria": "neutra",
    "has_last_signal": false,
    "sem4": {
-    "pattern": null,
-    "dir": null,
-    "pct": 2.49,
-    "date": "09/11"
-   },
-   "sem3": {
     "pattern": null,
     "dir": null,
     "pct": 5.19,
     "date": "16/11"
    },
-   "sem2": {
+   "sem3": {
     "pattern": "Envolvente bajista",
     "dir": "down",
     "pct": -4.77,
     "date": "23/11"
    },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.15,
+    "date": "30/11"
+   },
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 0.46,
-    "date": "2026-12-06"
+    "pct": 0.74,
+    "date": "2026-12-07"
    },
    "beta": {
     "b4": -0.37,
@@ -6454,9 +6538,9 @@
    "sector": "FOREX"
   },
   {
-   "date": "2026-12-06",
-   "close": 160.66,
-   "change_pct": -0.17,
+   "date": "2026-12-07",
+   "close": 160.94,
+   "change_pct": 0.0,
    "rvol": null,
    "high_volume": false,
    "categoria": "neutra",
@@ -6464,26 +6548,26 @@
    "sem4": {
     "pattern": null,
     "dir": null,
-    "pct": 0.8,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
     "pct": -0.74,
     "date": "16/11"
    },
-   "sem2": {
+   "sem3": {
     "pattern": null,
     "dir": null,
     "pct": 0.64,
     "date": "23/11"
    },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": 0.73,
+    "date": "30/11"
+   },
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": -0.17,
-    "date": "2026-12-06"
+    "pct": 0.0,
+    "date": "2026-12-07"
    },
    "beta": {
     "b4": 0.13,
@@ -6496,9 +6580,9 @@
    "sector": "FOREX"
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "close": 1.08,
-   "change_pct": 0.13,
+   "change_pct": 0.09,
    "rvol": null,
    "high_volume": false,
    "categoria": "neutra",
@@ -6506,26 +6590,26 @@
    "sem4": {
     "pattern": null,
     "dir": null,
-    "pct": -1.14,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
     "pct": -0.46,
     "date": "16/11"
    },
-   "sem2": {
+   "sem3": {
     "pattern": null,
     "dir": null,
     "pct": -0.21,
     "date": "23/11"
    },
+   "sem2": {
+    "pattern": null,
+    "dir": null,
+    "pct": -1.07,
+    "date": "30/11"
+   },
    "ultima": {
     "pattern": null,
     "dir": null,
-    "pct": 0.13,
-    "date": "2026-12-06"
+    "pct": 0.09,
+    "date": "2026-12-07"
    },
    "beta": {
     "b4": -0.19,
@@ -6536,90 +6620,6 @@
    },
    "symbol": "EURUSD=X",
    "sector": "FOREX"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 91.63,
-   "change_pct": 0.0,
-   "rvol": 0.0,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -2.52,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -3.41,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": 3.1,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.0,
-    "date": "2026-12-06"
-   },
-   "beta": {
-    "b4": 0.95,
-    "b3": 0.66,
-    "b2": 0.55,
-    "b1": 0.57,
-    "delta": -0.38
-   },
-   "symbol": "BZ=F",
-   "sector": "ÍNDICES Y MACRO"
-  },
-  {
-   "date": "2026-12-06",
-   "close": 83.15,
-   "change_pct": 0.0,
-   "rvol": 0.0,
-   "high_volume": false,
-   "categoria": "neutra",
-   "has_last_signal": false,
-   "sem4": {
-    "pattern": "Martillo",
-    "dir": "up",
-    "pct": -2.5,
-    "date": "09/11"
-   },
-   "sem3": {
-    "pattern": null,
-    "dir": null,
-    "pct": -5.17,
-    "date": "16/11"
-   },
-   "sem2": {
-    "pattern": null,
-    "dir": null,
-    "pct": -1.07,
-    "date": "23/11"
-   },
-   "ultima": {
-    "pattern": null,
-    "dir": null,
-    "pct": 0.0,
-    "date": "2026-12-06"
-   },
-   "beta": {
-    "b4": -0.47,
-    "b3": 0.45,
-    "b2": 0.21,
-    "b1": 0.25,
-    "delta": 0.72
-   },
-   "symbol": "CL=F",
-   "sector": "ÍNDICES Y MACRO"
   },
   {
    "date": "2026-12-04",
